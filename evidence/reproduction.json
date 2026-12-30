@@ -1,0 +1,17 @@
+{
+  "platform": "Linux x86_64",
+  "toolchain": {
+    "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "wasm-bindgen": "wasm-bindgen 0.2.114",
+    "protoc": "libprotoc 32.0"
+  },
+  "byteIdentical": true,
+  "sha256": {
+    "sender.d.ts": "acad56bed37c895022752693386d3797f525551e8af829f73196bfb1127bd017",
+    "sender.js": "c88e1d19ee5d35ffa905d5770c2cdd005c05030caa8ca9a8fa8914905c67d50d",
+    "sender_bg.wasm": "789fcc25d7a34e30f065eba5436c01805ba29f4d076f7560057d54875b56a94f",
+    "sender_bg.wasm.d.ts": "367af48b7d0512164413cdd7f97e2f4eaa155c5e585c7ee24f0a4414d9bc711d",
+    "channels-issuer": "db9eafc565d7181fd3db075b79aab464a34970cb2e607d3202e4f59e5f753424"
+  },
+  "scope": "Two builds in separate directories on one host, using the same offline dependency archive and toolchain. This comparison covers the generated WebAssembly, bindings, type declarations and native helper."
+}

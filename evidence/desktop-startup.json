@@ -1,0 +1,22 @@
+{
+  "platform": "Linux x64",
+  "launches": [
+    {
+      "profile": "new",
+      "windowShown": true,
+      "secondsAfterVisible": 15,
+      "logChecked": true,
+      "webUrlsInNetworkEvents": 0,
+      "proxyConnections": 0
+    },
+    {
+      "profile": "reopened",
+      "windowShown": true,
+      "secondsAfterVisible": 15,
+      "logChecked": true,
+      "webUrlsInNetworkEvents": 0,
+      "proxyConnections": 0
+    }
+  ],
+  "scope": "Standalone desktop app before providing service settings or a passphrase. Private X display, loopback rejection proxy and default Chromium NetLog. Limited startup observation. No claim about other apps, every OS service or all future network behavior."
+}

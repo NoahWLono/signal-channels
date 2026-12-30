@@ -1,0 +1,46 @@
+{
+  "patchSha256": "204d6f422b9286a4ee5508ce466fce0db70e85e5caff5f37f4f0a658d2c377ab",
+  "activitySourceSha256": "2f44b12adbd64b1298dfafc107acba8396ab1340c2b165e251649394ac273d4f",
+  "accessSourceSha256": "6daeb4d5aa64f8ed4dcd79ea19c6ea1b2c81c9cac7aa259990634605ccbba322",
+  "simulatedApiLevels": [
+    35,
+    36
+  ],
+  "testMethods": {
+    "ChannelsActivityTest": [
+      "onlyPostAndPreflightCanLeave",
+      "onlyTheLocalDocumentCanNavigate",
+      "packagedResourcesAreReadableAndNoStore",
+      "rendererLossClosesOnlyChannelsAndDiscardsView",
+      "standaloneSecuritySettings"
+    ],
+    "ChannelsAccessTest": [
+      "accountRejectionClosesAnOpenClient",
+      "accountSwitchUsesSeparateStorageAtTheSameOrigin",
+      "briefPauseHidesTheViewAndCancelsItsTimeout",
+      "corruptLocalKeyFailsWithoutOverwrite",
+      "deepSleepCannotExtendTheDeadline",
+      "failedPreferenceWriteDoesNotLoadContent",
+      "guardChecksExactMonotonicBoundary",
+      "incompleteSetupNeverCreatesWebView",
+      "lockedNeverCreatesWebView",
+      "losingLocalPreferencesStartsANewStoragePartition",
+      "masterSecretClearedForwardsToHostAndCloses",
+      "missingAccountCannotSelectAProfile",
+      "obsoleteBuildNeverCreatesWebView",
+      "pausedClientClosesAtDeadline",
+      "providerFailureNeverLoadsDefaultView",
+      "registrationChangeWhileAwayClosesTheOldView",
+      "replacementAtSameTimestampClosesTheOpenView",
+      "returningToLockedHostNeverShowsTheOldView",
+      "serverRejectionNeverCreatesWebView",
+      "unauthenticatedNeverCreatesWebView",
+      "unexpectedProviderProfileIsRejected",
+      "unsupportedProfileNeverLoadsDefaultView"
+    ]
+  },
+  "total": 54,
+  "matchingAssets": 7,
+  "failures": 0,
+  "scope": "Robolectric 4.16 on the Java activity and access helper from the Signal Android integration patch. Test substitutes supply host lifecycle, registration, preferences, key lock, recipient notifications and AndroidX profile selection. No actual Signal process, real Android WebView storage or renderer, device or account."
+}

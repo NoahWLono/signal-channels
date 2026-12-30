@@ -1,0 +1,46 @@
+{
+  "platform": "linux",
+  "node": "v24.22.3",
+  "readers": 2048,
+  "workerCount": 2,
+  "relayProcesses": 1,
+  "verifier": "native",
+  "overlap": 32,
+  "scope": "Disposable loopback only. One Node client process, individual states and tickets, normal ingress budget, paced waves with at most 32 outstanding clients. Timings include competing work and omit pacing gaps. No field devices or WAN.",
+  "follow": {
+    "n": 2048,
+    "medianMs": 1069.89,
+    "p95Ms": 2546.45,
+    "p99Ms": 4780.62,
+    "maxMs": 5071.09
+  },
+  "expiredBeforeRestart": {
+    "timerSeconds": 60,
+    "remainingBodyRows": 0,
+    "retainedSignedHeaders": 1,
+    "clock": "real elapsed time"
+  },
+  "gatewayRestartWithFullRoster": "PASS",
+  "readAndVerify": {
+    "n": 2048,
+    "medianMs": 2611.47,
+    "p95Ms": 9651.11,
+    "p99Ms": 15449.58,
+    "maxMs": 17602.74
+  },
+  "verifiedDeliveries": 6144,
+  "verifiedExpiredHeaders": 2048,
+  "startupRosterAudit": true,
+  "leave": {
+    "n": 2048,
+    "medianMs": 704.44,
+    "p95Ms": 1755.97,
+    "p99Ms": 2713.35,
+    "maxMs": 2938.25
+  },
+  "remaining": 0,
+  "signedPostRows": 4,
+  "encryptedAttachmentRows": 1,
+  "finalConsistency": "PASS",
+  "pacedSeconds": 2626.4
+}

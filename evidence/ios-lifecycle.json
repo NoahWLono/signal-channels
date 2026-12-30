@@ -1,0 +1,22 @@
+{
+  "clockRegressionLocks": true,
+  "duplicateHidePreservesDeadline": true,
+  "elapsedMilliseconds": [
+    0,
+    1,
+    30000,
+    44999,
+    45000,
+    45001,
+    300000,
+    86400000
+  ],
+  "malformedValuesRejected": 3,
+  "newScopeAfterReset": true,
+  "protectedDataLossLocks": true,
+  "registrationLossCloses": true,
+  "relockMilliseconds": 45000,
+  "sameControllerCannotReopen": true,
+  "scope": "Swift Foundation only. Monotonic instants supplied to the policy and two temporary preference suites. No Apple UI, WKWebView or physical erasure is tested.",
+  "storesTested": 2
+}

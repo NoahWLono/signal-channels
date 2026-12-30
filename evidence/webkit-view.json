@@ -1,0 +1,17 @@
+{
+  "scope": "Linux WebKitGTK load_html with a reserved HTTPS base and no relay. Two fresh renderer processes sharing one disposable browser profile. No Apple SDK or WKWebView device validation.",
+  "runs": [
+    {
+      "webkit": "2.53.4",
+      "phase": "create",
+      "secureOrigin": true,
+      "vaultUnlocked": true
+    },
+    {
+      "webkit": "2.53.4",
+      "phase": "reopen",
+      "secureOrigin": true,
+      "vaultUnlocked": true
+    }
+  ]
+}

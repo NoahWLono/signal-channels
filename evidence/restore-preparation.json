@@ -1,0 +1,51 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "packagedSHA256": "3d095c8f50e3495e560f8eb1d16091541f261aecf9d8b2e3af3365a20fc6fa56",
+  "sourceSHA256": "4fb4d9100749734bf4d16097e90ecd7b153de51bf381fb5c8b2b1a62132ba733",
+  "initialSlots": 5000000,
+  "eligibleAfterSweep": 4995904,
+  "expiredLeases": 4096,
+  "spentRows": [
+    2,
+    1
+  ],
+  "encryptedBodies": [
+    2,
+    1
+  ],
+  "retainedHeaders": 3,
+  "prunedOldHeaders": 1,
+  "visibleAfterRecovery": [
+    1,
+    3
+  ],
+  "elapsedTimerSeconds": 60,
+  "longerTimerSeconds": 259200,
+  "unchangedSource": true,
+  "checkedFirstAnchor": true,
+  "matchedAuthorTip": true,
+  "ciphertextMarkerInOriginal": true,
+  "ciphertextMarkerInCandidate": false,
+  "candidateFileMode": "0600",
+  "candidateDirectoryMode": "0700",
+  "remainingFreePages": 0,
+  "competingPreparations": 2,
+  "successfulPreparations": 1,
+  "rejected": [
+    "malformed approval",
+    "different digest",
+    "nested output",
+    "source link",
+    "uncommitted sidecar",
+    "gateway material",
+    "incorrect count with matching digest",
+    "bad signature on overdue history",
+    "existing destination",
+    "earlier valid snapshot with current approval"
+  ],
+  "prepareSeconds": 1561.266,
+  "totalSeconds": 5389.615,
+  "promoted": false,
+  "scope": "Closed operator snapshot of a local synthetic ledger. Real one-minute expiry. Old history, spent entries and lease cohorts use simulated ages. The expected digest was provided locally. Matching a digest cannot prove freshness, detect later changes elsewhere or guarantee data erasure."
+}

@@ -1,0 +1,65 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+plugins {
+    id 'com.android.application' version '9.4.0'
+}
+
+def staging = layout.buildDirectory.dir('channels')
+def prepareClient = tasks.register('prepareClient', Sync) {
+    into staging
+    def client = file('../../dist')
+    def assets = ['index.html', 'app.js', 'app.css', 'icon-192.png', 'icon-512.png',
+                  'mark.svg', 'manifest.webmanifest']
+    from(client) {
+        include assets
+        into 'assets/channels'
+    }
+    from('../../web/icon-192.png') {
+        rename { 'mark.png' }
+        into 'res/drawable-nodpi'
+    }
+    doFirst {
+        if (!assets.every { new File(client, it).isFile() }) {
+            throw new GradleException('Run npm run build from the repository root before building Android.')
+        }
+    }
+}
+
+android {
+    namespace = 'org.privatechannels.app'
+    compileSdk {
+        version = release(37)
+    }
+    defaultConfig {
+        applicationId = 'org.privatechannels.app'
+        minSdk = 29
+        targetSdk = 36
+        versionCode = 1
+        versionName = '1.0.0'
+    }
+    sourceSets {
+        main {
+            assets.srcDir(staging.get().dir('assets'))
+            res.srcDir(staging.get().dir('res'))
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all {
+            systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+            if (project.hasProperty('sdkJars')) {
+                systemProperty 'robolectric.offline', 'true'
+                systemProperty 'robolectric.dependency.dir', project.property('sdkJars')
+            }
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn prepareClient }
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16'
+}

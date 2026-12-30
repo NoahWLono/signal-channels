@@ -1,0 +1,61 @@
+{
+  "platform": "linux",
+  "architecture": "x64",
+  "transportInterfaces": [
+    "lo"
+  ],
+  "display": "private Xvfb",
+  "hostVersion": "8.42.0-alpha.1",
+  "mainBundleSha256": "9da0517bccaf386f0e72230b35db2bd72aebdf84e538cdf387afa028b0c17ee2",
+  "preloadBundleSha256": "5d53dafe18db123a4489b8e2c4474d1ce47f00a5270c291beb6150250abd2aa2",
+  "serviceSha256": "4951dd3c2827c38719098a4c7379105da99f3dcee9b627b418221e7c6ad07042",
+  "node": "v24.24.0",
+  "electron": "45.8.0",
+  "mockLinkedProfiles": 2,
+  "syntheticAccounts": 3,
+  "linkScreenChecks": 4,
+  "signInMenusAbsent": true,
+  "menuAfterLink": true,
+  "reusedWindow": true,
+  "partitionSeparate": true,
+  "sandboxed": true,
+  "fingerprintMatched": true,
+  "subscriptionCounts": [
+    0,
+    1,
+    0
+  ],
+  "timersSeconds": [
+    259200,
+    60,
+    259200
+  ],
+  "beforeHide": [
+    0,
+    1
+  ],
+  "mainWindowHideClosedChannels": true,
+  "lockedOnReopen": true,
+  "lockedOnRestart": true,
+  "afterReopen": [
+    0,
+    2
+  ],
+  "afterAppRestart": [
+    0,
+    2
+  ],
+  "expiredTextObservedAfterUnlock": false,
+  "readOnly": true,
+  "visibleHostPostMarkers": 0,
+  "requests": {
+    "publisher": 10,
+    "reader": 11
+  },
+  "unlinkClosedAndHidMenu": 2,
+  "passphraseRequiredOnSameAccountRelink": true,
+  "confirmedAccountSwitch": true,
+  "freshSetupForReplacement": true,
+  "issues": 0,
+  "scope": "Signal Desktop ci.js, upstream local mock servers, synthetic profiles and a local Channels service. The main and preload bundles match the Linux archive. Only loopback was available. No live Signal accounts, external infrastructure or signed release."
+}

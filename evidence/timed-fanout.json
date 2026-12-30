@@ -1,0 +1,21 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "subscribers": 5000000,
+  "postRows": 1,
+  "authenticatedLocalReads": 5000000,
+  "allEnvelopesMatch": true,
+  "decryptingClients": 1,
+  "schema": 3,
+  "timed": true,
+  "timerDays": 3,
+  "encryptedAttachmentRows": 1,
+  "expiredAttachmentRows": 0,
+  "expiryCheck": "Ledger clock advanced three days after all reads",
+  "anonymousAccessSpotChecks": 4,
+  "sqliteBytes": 571858944,
+  "bulkFillSeconds": 1864.81,
+  "prepareVerifyAndPublishWithCapacityChecksMs": 286.87,
+  "readPassSeconds": 2423.441,
+  "scope": "One real Sender Key post, one decryption, distinct subscription credentials walked sequentially through Store.dispatch. No network, HPKE, concurrent devices or WAN."
+}

@@ -1,0 +1,19 @@
+{
+  "platform": "linux",
+  "architecture": "x64",
+  "profiles": [
+    "fresh",
+    "reopened"
+  ],
+  "asarSha256": "9b027426f0481ed4067e79062bde5906c0a5dc0eb14e91c567b495da09581a15",
+  "transportInterfaces": [
+    "lo"
+  ],
+  "display": "private Xvfb",
+  "secondsWithWindow": 20,
+  "localDatabaseCreated": true,
+  "noMissingModuleErrorInOutput": true,
+  "gracefulShutdown": true,
+  "quit": "Ctrl+Q",
+  "scope": "Two unregistered launches of an unpacked Linux x64 host with network and filesystem isolation. No outside network, account, linking, Channels menu activation or message delivery. All working data discarded."
+}

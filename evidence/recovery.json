@@ -1,0 +1,24 @@
+{
+  "platform": "linux",
+  "node": "v24.22.3",
+  "initialSubscriptions": 5000000,
+  "postRows": 1,
+  "snapshotBytes": 571940864,
+  "backupAndVerificationSeconds": 261.498,
+  "totalSeconds": 457.115,
+  "originalHeadPreserved": true,
+  "fullIndexAndSchemaChecks": "PASS",
+  "startupRosterAudits": 2,
+  "verifiedTicketSamples": 5,
+  "sweepBatches": [
+    2000,
+    2000,
+    96,
+    0
+  ],
+  "readmittedAfterRestart": 4096,
+  "activeAfterRefill": 5000000,
+  "offlineIntegrityAfterRefill": "PASS",
+  "gatewayKeyIncluded": false,
+  "scope": "Synthetic upgraded five-million-member database. SQLite online backup API with no concurrent writes. Simulated lease-expiry cohort on the restored copy. No production failover or independent remote checkpoint."
+}

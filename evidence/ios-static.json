@@ -1,0 +1,13 @@
+{
+  "platform": "Linux",
+  "swift": "Swift version 6.2.3 (swift-6.2.3-RELEASE)",
+  "standaloneSourcesParsed": true,
+  "hostAvailabilityAndResetHooksPresent": true,
+  "standalonePrivacyManifestChecked": true,
+  "testSourcesParsed": true,
+  "patchedHostSourcesParsed": true,
+  "projectAndSchemeChecked": true,
+  "scriptAndStyleHashesMatch": true,
+  "icon": "1024x1024 RGB",
+  "scope": "Static checks only. The Apple SDK, XCTest execution, Simulator, device launch, code signing and App Store validation are separate requirements."
+}

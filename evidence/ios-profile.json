@@ -1,0 +1,10 @@
+{
+  "engine": "Playwright WebKit",
+  "version": "26.5",
+  "executedProfileFlowFromXCTestSource": true,
+  "firstSetup": true,
+  "unlockAfterWrongPassphrase": true,
+  "returnsToBlankLockedForm": true,
+  "externalRequests": 0,
+  "scope": "Linux WebKit with the generated single-document app at a simulated reserved origin. Runs only the JS test body. No Swift execution, Apple build, Simulator or device."
+}

@@ -1,0 +1,17 @@
+{
+  "device": "AOSP Automated Test Device x86_64, software emulation on Linux",
+  "androidApi": 35,
+  "androidWebView": "124.0.6367.219",
+  "unsignedApkBeforeHandlerSha256": "9cb82299eefce03fb35e5a079e8e6533c7e74a5a8840c39522dfe2eb8dfb6a92",
+  "phasesStarted": [
+    "launch",
+    "secure-entry"
+  ],
+  "outcome": "Renderer process exited before the setup screen was confirmed. Android terminated the old host process after an unhandled renderer exit.",
+  "rendererExitCode": 5,
+  "profileCreated": false,
+  "postDeliveryTested": false,
+  "testPackagesAndTunnelRemoved": true,
+  "change": "The new application handles onRenderProcessGone by disposing of the view and closing the activity. A new launch requires opening the encrypted profile again.",
+  "scope": "Earlier shell, test-only package identity and trust. One software-emulated image, no hardware. This observation does not identify the root cause or establish compatibility on other WebView versions."
+}

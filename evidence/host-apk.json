@@ -1,0 +1,70 @@
+{
+  "task": ":Signal-Android:assemblePlayProdDebug",
+  "minimumApi": 23,
+  "targetApi": 36,
+  "packages": {
+    "arm64-v8a": {
+      "bytes": 150309937,
+      "sha256": "4edbd6f8589d89eaff174430e1ca3d87469fe3d1c7f30c6fd10408b23ac545ba",
+      "dexFiles": 27,
+      "matchingAssets": 7,
+      "nativeLibraryFiles": 13,
+      "architectures": [
+        "arm64-v8a"
+      ]
+    },
+    "armeabi-v7a": {
+      "bytes": 135956134,
+      "sha256": "2a4ce8c0768f44b4fc95094debf7b03be181cd0b7efa5b14c17733b1396ffba3",
+      "dexFiles": 27,
+      "matchingAssets": 7,
+      "nativeLibraryFiles": 13,
+      "architectures": [
+        "armeabi-v7a"
+      ]
+    },
+    "universal": {
+      "bytes": 279241939,
+      "sha256": "0010d6aa761a2fde65a5432c7f09e5067afa31e54dd0847648db59968b231498",
+      "dexFiles": 27,
+      "matchingAssets": 7,
+      "nativeLibraryFiles": 52,
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ]
+    },
+    "x86": {
+      "bytes": 155846555,
+      "sha256": "a507dd00fb6b9a50a9d268676d2072575d8f2c333b308b1cd1b22af8b5ae6b33",
+      "dexFiles": 27,
+      "matchingAssets": 7,
+      "nativeLibraryFiles": 13,
+      "architectures": [
+        "x86"
+      ]
+    },
+    "x86_64": {
+      "bytes": 157486109,
+      "sha256": "df1d80205b9f5af7de90b6a19f6b1d465172efbda3b78b6a85da3abdc4f0d8f0",
+      "dexFiles": 27,
+      "matchingAssets": 7,
+      "nativeLibraryFiles": 13,
+      "architectures": [
+        "x86_64"
+      ]
+    }
+  },
+  "signatureVerified": true,
+  "sameSigner": true,
+  "sameCode": true,
+  "sameNativeLibrariesPerArchitecture": true,
+  "debuggable": true,
+  "exported": false,
+  "activityAndHandlerStringsPresent": true,
+  "hostAccessMarkersPresent": true,
+  "profileSelectionMarkersPresent": true,
+  "scope": "Private local debug assembly of the pinned Android host. APK signatures, manifests, DEX markers and contents, seven bundled resources, native library headers and archive integrity. The branded host APKs were never installed or distributed. No Signal accounts."
+}

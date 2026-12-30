@@ -1,0 +1,19 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "verifier": "native",
+  "transport": "in-process",
+  "distinctSubscriptions": 5000000,
+  "successfulIssuanceChecks": 5000872,
+  "encryptedHttpRequests": 0,
+  "acceptedPresentations": 5000000,
+  "verifiedAndDecryptedTimedPosts": 5000000,
+  "postRows": 1,
+  "attachmentRows": 1,
+  "gatewayWorkers": 4,
+  "maximumReadsInFlight": 16,
+  "setupSeconds": 953.141,
+  "readElapsedSeconds": 59687.268,
+  "readsPerSecond": 83.77,
+  "scope": "One synthetic ledger and signed three-day post. Local bulk enrollment, common verified invitation checkpoint. Fresh client cache per ticket. In-process RPC through the issuer and verifier. No HTTP or OHTTP. Each successful cursor read requires credential issuance, randomized proof, signature, chain and plaintext checks. Times include host contention and any pauses. No separate relay, TLS, WAN, mobile devices or simultaneous audience. Counts cover completed ranges."
+}

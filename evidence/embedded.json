@@ -1,0 +1,20 @@
+[
+  {
+    "origin": "https://channels.local.invalid/",
+    "engine": "26.5",
+    "bundledDocument": true,
+    "publishAndReload": "pass",
+    "independentAuthorReadOnly": "pass",
+    "customTimerAndTimedPost": "pass",
+    "pageAndConsoleErrors": 0
+  },
+  {
+    "origin": "https://appassets.androidplatform.net/channels/",
+    "engine": "156.0.8078.79",
+    "bundledDocument": true,
+    "publishAndReload": "pass",
+    "independentAuthorReadOnly": "pass",
+    "customTimerAndTimedPost": "pass",
+    "pageAndConsoleErrors": 0
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "node": "v24.22.3",
+  "caddy": "2.6.2",
+  "serviceProcesses": 3,
+  "proxyProcesses": 2,
+  "edgeTls": "1.3",
+  "gatewayTls": "1.3",
+  "ledger": "mutual TLS 1.3",
+  "preprovisionedLedger": true,
+  "privatePathsHidden": true,
+  "accessControlPreflight": true,
+  "timedTextBytes": 4096,
+  "verifiedDecryption": true,
+  "invitationResetAndLeave": true,
+  "upstreamOutageStatus": 502,
+  "selectedLogMarkersAbsent": true,
+  "pinnedBrowser": {
+    "browser": "156.0.8078.79",
+    "tlsCertificateValidation": true,
+    "freshContexts": 2,
+    "pinnedRelayOnly": true,
+    "tunnelRequests": 6,
+    "cookiePresentAtStaticOrigin": true,
+    "tunnelWithoutCookieOrReferrer": true,
+    "syntheticTextNotInOuterRequests": true,
+    "timedTextVerifiedReadOnly": true
+  },
+  "android": {
+    "compiled": true,
+    "signedTestPackages": 2,
+    "sameDex": true,
+    "sameAssets": 7,
+    "originalUnsignedSha256": "977352ee5e20e93a304664d5f11ac6f113acb326493afe675634c4c05c542fc3",
+    "executed": false,
+    "scope": "Packaging and byte comparisons only. No Android runtime check."
+  },
+  "scope": "Loopback only. Caddy site templates with ephemeral certificates, private binds and random ports. OHTTP, independent relay, gateway and private ledger processes. Test CA trusted only for this run. No public DNS, production certificates, remote networks or operator isolation."
+}

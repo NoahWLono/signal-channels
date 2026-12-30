@@ -1,0 +1,58 @@
+{
+  "android": {
+    "base": "c05596c69b6af86bd7383ff32c30090f6d80d0d2",
+    "patchSha256": "204d6f422b9286a4ee5508ce466fce0db70e85e5caff5f37f4f0a658d2c377ab",
+    "reverseApplyCheck": true,
+    "matchesReappliedFiles": true,
+    "paths": 14,
+    "task": ":Signal-Android:compilePlayProdDebugJavaWithJavac",
+    "gradle": "9.6.0",
+    "androidPlugin": "9.4.0",
+    "compileSdk": 37,
+    "activityClassSha256": "fcf82d10ab3bf2b83cc59fca2e08fbf71b1b929b3f85c970d95eaa9b274e4e9e",
+    "accessClassSha256": "bf8f0b8ede7b61744f533546b2f57c9eabdf89513d4570c0e31c0ec31eefa9c9",
+    "activitySourceSha256": "2f44b12adbd64b1298dfafc107acba8396ab1340c2b165e251649394ac273d4f",
+    "accessSourceSha256": "6daeb4d5aa64f8ed4dcd79ea19c6ea1b2c81c9cac7aa259990634605ccbba322",
+    "androidxWebkit": "1.15.0",
+    "compiledProfileSelection": true,
+    "compiledHostChecks": true,
+    "compiledSettingsEntry": true,
+    "compiledPassphraseActivity": true,
+    "compiledWebViewRestrictions": true,
+    "compiledRendererCleanup": true,
+    "matchingAssets": 7,
+    "scope": "Compiled JVM output and source resources of the patched host. No production signing, account registration or launch of Signal Android."
+  },
+  "desktop": {
+    "base": "2ad75a9dd52da7ff64b042232400183c406ed4a3",
+    "patchSha256": "45dbd8554a5404a06281631e2a6a199a0d1a58ed214cc885e049c10c2319f51a",
+    "reverseApplyCheck": true,
+    "matchesReappliedFiles": true,
+    "paths": 15,
+    "tasks": [
+      "pnpm exec tsc --noEmit",
+      "pnpm run build:rolldown:prod"
+    ],
+    "desktopVersion": "8.42.0-alpha.1",
+    "typescript": "6.0.2",
+    "rolldown": "1.0.1",
+    "mainBundleSha256": "9da0517bccaf386f0e72230b35db2bd72aebdf84e538cdf387afa028b0c17ee2",
+    "preloadBundleSha256": "5d53dafe18db123a4489b8e2c4474d1ce47f00a5270c291beb6150250abd2aa2",
+    "accountLifecycleIpcInBundles": true,
+    "persistentPartitionAndLockInBundle": true,
+    "dedicatedSessionSpellingDisabledInBundle": true,
+    "matchingAssets": 7,
+    "scope": "JS bundle and packaging inputs. The unpacked Linux host, standalone Electron client and menu tests have separate records."
+  },
+  "ios": {
+    "base": "8bbac7867195482f5f91d51aa5f2d93d323adeda",
+    "patchSha256": "c4925b9741caceb0e595ed18e8a0159b7fa4229c27073b5d7a24e3d679acce7d",
+    "reverseApplyCheck": true,
+    "matchesReappliedFiles": true,
+    "paths": 5,
+    "matchedEmbeddedDocument": true,
+    "matchedSwiftController": true,
+    "matchedSwiftLifecycle": true,
+    "scope": "Resource and source comparisons. Swift syntax and Xcode structure are covered separately. No Apple build or runtime is claimed."
+  }
+}

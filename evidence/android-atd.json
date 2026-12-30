@@ -1,0 +1,25 @@
+{
+  "device": "AOSP Automated Test Device x86_64, software emulation on Linux, one emulated CPU",
+  "androidApi": 37,
+  "androidWebView": "145.0.7632.218",
+  "originalUnsignedSha256": "977352ee5e20e93a304664d5f11ac6f113acb326493afe675634c4c05c542fc3",
+  "phasesStarted": ["launch", "secure-entry"],
+  "secureEntryConfirmed": false,
+  "rendererExitCode": 5,
+  "observations": [
+    "The WebView renderer process exited before the entry document was confirmed.",
+    "Android recorded an application-requested finish for ChannelsActivity. The original test host PID remained alive after the renderer exited.",
+    "The pending JavaScript callback did not confirm the entry screen. The instrumentation reported AssertionError at secure-entry. No profile was created.",
+    "Both test applications and the temporary port mapping were removed."
+  ],
+  "separateControl": {
+    "document": "One local HTML paragraph displaying Hello",
+    "internetPermission": false,
+    "channelsAssetsOrCode": false,
+    "observed": ["LAUNCH", "LOAD", "CRASH"],
+    "pageFinished": false,
+    "javascriptChecksReached": false,
+    "testPackageRemoved": true
+  },
+  "scope": "Manual summary of two disposable runs on one software emulator. The guest clock was synchronized during Channels startup. The subsequent control did not require clock synchronization or a network. Neither check established a root cause or compatibility on hardware. The current instrumentation detects a closed activity sooner. The optional control reproduces the same page and callbacks."
+}

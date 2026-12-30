@@ -1,0 +1,54 @@
+{
+  "node": "v24.22.3",
+  "caddy": "2.6.2",
+  "serviceProcesses": 3,
+  "proxyProcesses": 2,
+  "edgeTls": "1.3",
+  "gatewayTls": "1.3",
+  "ledger": "mutual TLS 1.3",
+  "preprovisionedLedger": true,
+  "privatePathsHidden": true,
+  "accessControlPreflight": true,
+  "timedTextBytes": 4096,
+  "verifiedDecryption": true,
+  "invitationResetAndLeave": true,
+  "upstreamOutageStatus": 502,
+  "selectedLogMarkersAbsent": true,
+  "webKitView": {
+    "scope": "Linux WebKitGTK load_html and two processes using one temporary profile. Direct HTTPS to an ephemeral loopback ingress with trust limited to the test leaf. No Apple SDK, WKWebView or phone.",
+    "runs": [
+      {
+        "webkit": "2.53.4",
+        "phase": "create",
+        "secureOrigin": true,
+        "vaultUnlocked": true,
+        "relayResourceStarts": 8
+      },
+      {
+        "webkit": "2.53.4",
+        "phase": "reopen",
+        "secureOrigin": true,
+        "vaultUnlocked": true,
+        "relayResourceStarts": 2
+      }
+    ],
+    "sharedSimulatorScript": true,
+    "relayFlowSha256": "9930d0030466e02dab7b45b3681bcef0f0e27ab0c41f1f68f0db02ceb5058743",
+    "syntheticReadOnlyFollow": true,
+    "timersSeconds": [
+      259200,
+      60
+    ],
+    "secondsBetweenProcesses": 64.01,
+    "encryptedBodyRows": [
+      2,
+      1,
+      2
+    ],
+    "originalHeadersUnchanged": true,
+    "expiredTextObservedOnReopen": false,
+    "publishedAfterExpiry": true,
+    "relocked": true
+  },
+  "scope": "Loopback only. Caddy site templates with ephemeral certificates, private binds and random ports. OHTTP, independent relay, gateway and private ledger processes. Test CA trusted only for this run. No public DNS, production certificates, remote networks or operator isolation."
+}

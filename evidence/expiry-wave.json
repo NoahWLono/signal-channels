@@ -1,0 +1,24 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "simultaneousDeadlines": 1001,
+  "totalPosts": 1002,
+  "expiredHiddenBeforeSweep": true,
+  "cleanupBatches": [
+    500,
+    500,
+    1
+  ],
+  "fastSweepRequested": [
+    true,
+    true,
+    false
+  ],
+  "restartAfterBatch": 1,
+  "remainingAttachments": 1,
+  "verifiedHistoryPages": 42,
+  "visiblePosts": 1,
+  "tipMatches": true,
+  "finalDatabaseCheck": "PASS",
+  "scope": "Synthetic ledger using real signed timed posts, virtual clock, bounded cleanup called directly and a reader starting at the beginning. No elapsed-minute, network, device or throughput claim."
+}

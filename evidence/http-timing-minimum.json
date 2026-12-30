@@ -1,0 +1,113 @@
+{
+  "node": "v24.14.0",
+  "undici": "7.21.0",
+  "platform": "linux",
+  "sourceSHA256": "11c20ba2510a49781b79530d64aa93be353ec4804c9b7f3beee7c7499da916dd",
+  "trials": [
+    {
+      "pauseMs": 0,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "first": "ok",
+      "second": "ok",
+      "third": "ok",
+      "elapsedMs": 24,
+      "heldMs": 0,
+      "timeouts": 0,
+      "connections": 1,
+      "replies": 3
+    },
+    {
+      "pauseMs": 900,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "first": "ok",
+      "second": "ok",
+      "third": "ok",
+      "elapsedMs": 903,
+      "heldMs": 900,
+      "timeouts": 0,
+      "connections": 1,
+      "replies": 3
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "first": "ok",
+      "second": "ECONNRESET",
+      "third": "ok",
+      "elapsedMs": 6335,
+      "heldMs": 6306,
+      "timeouts": 1,
+      "connections": 2,
+      "replies": 2
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 4000,
+      "first": "ok",
+      "second": "ok",
+      "third": "ok",
+      "elapsedMs": 6355,
+      "heldMs": 6318,
+      "timeouts": 0,
+      "connections": 1,
+      "replies": 3
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "first": "ok",
+      "second": "ECONNRESET",
+      "third": "ok",
+      "elapsedMs": 6302,
+      "heldMs": 6300,
+      "timeouts": 1,
+      "connections": 2,
+      "replies": 2
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 4000,
+      "first": "ok",
+      "second": "ok",
+      "third": "ok",
+      "elapsedMs": 6322,
+      "heldMs": 6313,
+      "timeouts": 0,
+      "connections": 1,
+      "replies": 3
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "first": "ok",
+      "second": "ECONNRESET",
+      "third": "ok",
+      "elapsedMs": 6891,
+      "heldMs": 6410,
+      "timeouts": 1,
+      "connections": 2,
+      "replies": 2
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 4000,
+      "first": "ok",
+      "second": "ok",
+      "third": "ok",
+      "elapsedMs": 6301,
+      "heldMs": 6302,
+      "timeouts": 0,
+      "connections": 1,
+      "replies": 3
+    }
+  ],
+  "scope": "Single-client HTTP/1.1 loopback control with fixed text. The server thread deliberately pauses once before the second POST. The third POST is separate. No channel, proof, TLS, HTTP proxy, production traffic or Node process abort. Results depend on scheduling and socket reuse."
+}

@@ -1,0 +1,5 @@
+{
+  "assembledTestSourceParsed": true,
+  "relayFlowSha256": "9930d0030466e02dab7b45b3681bcef0f0e27ab0c41f1f68f0db02ceb5058743",
+  "scope": "Swift parsing of the temporary test source only. No type check, SDK build, simulator or device run."
+}

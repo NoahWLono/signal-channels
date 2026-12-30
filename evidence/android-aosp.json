@@ -1,0 +1,33 @@
+{
+  "device": "AOSP Android 16 default x86_64 image, SDK revision 2. Android Emulator 37.3.10 on Linux with software CPU emulation and one vCPU.",
+  "androidApi": 36,
+  "androidWebView": "133.0.6943.137",
+  "activity": "local.webview.control.ControlActivity",
+  "internetPermission": false,
+  "channelsAssetsOrCode": false,
+  "runs": [
+    {
+      "cpuModel": "max",
+      "requestedGpu": "swiftshader",
+      "observed": [
+        "LAUNCH",
+        "LAUNCH"
+      ],
+      "nativeProcessCrashes": 2,
+      "loadReached": false,
+      "testPackageRemoved": true
+    },
+    {
+      "cpuModel": "Westmere",
+      "requestedGpu": "lavapipe",
+      "observed": [
+        "LAUNCH",
+        "LAUNCH"
+      ],
+      "nativeProcessCrashes": 2,
+      "loadReached": false,
+      "testPackageRemoved": true
+    }
+  ],
+  "scope": "Two boot configurations of the same disposable system image. Each control launched twice. Both app processes ended during WebView initialization before the HTML load marker. After Android logged both exits, the test log listener was stopped and the harness uninstalled its package. No Channels app ran on this image. No root cause or physical device behavior is established."
+}

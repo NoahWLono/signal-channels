@@ -1,0 +1,601 @@
+{
+  "core": {
+    "Android/Channels-evaluation.apk": {
+      "bytes": 308212,
+      "sha256": "e7dbfa8fdbb8c9608707ba5e67d6dad30e126b024d4115f45d425280955cbcfb",
+      "executable": false
+    },
+    "Android/Channels-unsigned.apk": {
+      "bytes": 300757,
+      "sha256": "977352ee5e20e93a304664d5f11ac6f113acb326493afe675634c4c05c542fc3",
+      "executable": false
+    },
+    "Channels-review.pdf": {
+      "bytes": 322032,
+      "sha256": "8b0a67ecff56cb6b51a159947f713a91ba13fc9d772865e31c685ac5f3d73994",
+      "executable": false
+    },
+    "Delivery-calculator.html": {
+      "bytes": 24143,
+      "sha256": "2012ab012e7ea911fe123eed3be56b152b76f9ce30e5010e6be3f341c55879bc",
+      "executable": false
+    },
+    "Desktop/App/assets/app.css": {
+      "bytes": 12420,
+      "sha256": "7c69c13d7b524a472b1361f07826cb8046331896a00f944141dda28455b452f3",
+      "executable": false
+    },
+    "Desktop/App/assets/app.js": {
+      "bytes": 624018,
+      "sha256": "ab241836e4645f83cb0def7751ddd82ae582dd9929ce99356d67b7365f624586",
+      "executable": false
+    },
+    "Desktop/App/assets/icon-192.png": {
+      "bytes": 5882,
+      "sha256": "df1eed53308cca434c1b5c8bb8d4e534fdd023951c451ccd560d1be341fed59a",
+      "executable": false
+    },
+    "Desktop/App/assets/icon-512.png": {
+      "bytes": 22620,
+      "sha256": "4e5a4c9c4f16d833e8ac8f09084fe9e7c7b24adcea13e9ee733034c8a9d0191d",
+      "executable": false
+    },
+    "Desktop/App/assets/index.html": {
+      "bytes": 949,
+      "sha256": "6a2c99aeab86e7344ffd1ccaf45ffa3ebffdcec15ace0d35ad50448a1a721466",
+      "executable": false
+    },
+    "Desktop/App/assets/manifest.webmanifest": {
+      "bytes": 282,
+      "sha256": "805b1312243688eb837b739714fcc42010be2667e2e923bd16b9b4cb11db96a3",
+      "executable": false
+    },
+    "Desktop/App/assets/mark.svg": {
+      "bytes": 378,
+      "sha256": "ee8fa842ecfadb695710344afaf1c0447b6108542d46e67660220f5333e23c5e",
+      "executable": false
+    },
+    "Desktop/App/assets/sw.js": {
+      "bytes": 907,
+      "sha256": "97970ca6df1e01379c11c55b52da71b00037ee9b4d218ecf07fbe2f9769ed744",
+      "executable": false
+    },
+    "Desktop/App/main.js": {
+      "bytes": 4807,
+      "sha256": "070d48f69c2b85a424784c141cc48c8790c0fe1fa3143c1b58a15b99e2d5dd7b",
+      "executable": false
+    },
+    "Desktop/App/package.json": {
+      "bytes": 121,
+      "sha256": "d2157d398c987e1373bd1faf664bb38d3939540eb6394e6582270bbc7ca1812f",
+      "executable": false
+    },
+    "LICENSE": {
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "executable": false
+    },
+    "Notices/Rust-notices.txt": {
+      "bytes": 391143,
+      "sha256": "1f8db0c39bd57e3352fd0f8ffa4d151770c5fb26946d18cb111fcd71239727dd",
+      "executable": false
+    },
+    "Notices/SBOM.cdx.json": {
+      "bytes": 227155,
+      "sha256": "ee3298e63c9779ae47b291a8f46dbdc0cef163b6cab489b768de3513f10ba332",
+      "executable": false
+    },
+    "Notices/Third-party.txt": {
+      "bytes": 9187,
+      "sha256": "48b18a10cc3865f653a22bd00f1a7ae985af7bc058a46b13b1194e27b72b116d",
+      "executable": false
+    },
+    "Patches/Signal-Android.patch": {
+      "bytes": 694577,
+      "sha256": "204d6f422b9286a4ee5508ce466fce0db70e85e5caff5f37f4f0a658d2c377ab",
+      "executable": false
+    },
+    "Patches/Signal-Desktop.patch": {
+      "bytes": 688249,
+      "sha256": "45dbd8554a5404a06281631e2a6a199a0d1a58ed214cc885e049c10c2319f51a",
+      "executable": false
+    },
+    "Patches/Signal-iOS.patch": {
+      "bytes": 651741,
+      "sha256": "c4925b9741caceb0e595ed18e8a0159b7fa4229c27073b5d7a24e3d679acce7d",
+      "executable": false
+    },
+    "Recovery/prepare-restore.mjs": {
+      "bytes": 31864,
+      "sha256": "3d095c8f50e3495e560f8eb1d16091541f261aecf9d8b2e3af3365a20fc6fa56",
+      "executable": false
+    },
+    "START-HERE.md": {
+      "bytes": 6055,
+      "sha256": "02412f09af5b64717b24728e35df76f6704143a5733ccef7b5e112b3dc202e5b",
+      "executable": false
+    },
+    "Service/admin.mjs": {
+      "bytes": 66369,
+      "sha256": "126d622733d355771ad534a90b3c50bd6bda21754a827dd48779ce482d5a58ca",
+      "executable": false
+    },
+    "Service/dist/app.css": {
+      "bytes": 12420,
+      "sha256": "7c69c13d7b524a472b1361f07826cb8046331896a00f944141dda28455b452f3",
+      "executable": false
+    },
+    "Service/dist/app.js": {
+      "bytes": 624018,
+      "sha256": "ab241836e4645f83cb0def7751ddd82ae582dd9929ce99356d67b7365f624586",
+      "executable": false
+    },
+    "Service/dist/icon-192.png": {
+      "bytes": 5882,
+      "sha256": "df1eed53308cca434c1b5c8bb8d4e534fdd023951c451ccd560d1be341fed59a",
+      "executable": false
+    },
+    "Service/dist/icon-512.png": {
+      "bytes": 22620,
+      "sha256": "4e5a4c9c4f16d833e8ac8f09084fe9e7c7b24adcea13e9ee733034c8a9d0191d",
+      "executable": false
+    },
+    "Service/dist/index.html": {
+      "bytes": 949,
+      "sha256": "6a2c99aeab86e7344ffd1ccaf45ffa3ebffdcec15ace0d35ad50448a1a721466",
+      "executable": false
+    },
+    "Service/dist/manifest.webmanifest": {
+      "bytes": 282,
+      "sha256": "805b1312243688eb837b739714fcc42010be2667e2e923bd16b9b4cb11db96a3",
+      "executable": false
+    },
+    "Service/dist/mark.svg": {
+      "bytes": 378,
+      "sha256": "ee8fa842ecfadb695710344afaf1c0447b6108542d46e67660220f5333e23c5e",
+      "executable": false
+    },
+    "Service/dist/sw.js": {
+      "bytes": 907,
+      "sha256": "97970ca6df1e01379c11c55b52da71b00037ee9b4d218ecf07fbe2f9769ed744",
+      "executable": false
+    },
+    "Service/native/channels-issuer-linux-x64": {
+      "bytes": 640200,
+      "sha256": "db9eafc565d7181fd3db075b79aab464a34970cb2e607d3202e4f59e5f753424",
+      "executable": true
+    },
+    "Service/server.mjs": {
+      "bytes": 605992,
+      "sha256": "4951dd3c2827c38719098a4c7379105da99f3dcee9b627b418221e7c6ad07042",
+      "executable": false
+    },
+    "iOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png": {
+      "bytes": 49221,
+      "sha256": "95249b58992555e38f487e1177b7c41221bc6ff0057ebd4a778c49582674f0a1",
+      "executable": false
+    },
+    "iOS/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "bytes": 134,
+      "sha256": "6ad2c5c3bbcf972c7f02d217d6afcac3f24a10e30510c7e2d06c582371ed9d22",
+      "executable": false
+    },
+    "iOS/Assets.xcassets/Contents.json": {
+      "bytes": 40,
+      "sha256": "10e3b5dc202f1cd9fad1f688c8fc9fe9e9669bf3f8295e67d216b10fd99b6f49",
+      "executable": false
+    },
+    "iOS/Channels.xcodeproj/project.pbxproj": {
+      "bytes": 10627,
+      "sha256": "7e62c4ac05bad0300028e675b5c95d75af27348148cacc71af1fdb7eaaa413a9",
+      "executable": false
+    },
+    "iOS/Channels.xcodeproj/xcshareddata/xcschemes/Channels.xcscheme": {
+      "bytes": 2847,
+      "sha256": "37411de2e4ce4ca004c8c5bdd2d1debf81c36749b663340a31f92710bf0b104e",
+      "executable": false
+    },
+    "iOS/ChannelsApplication.swift": {
+      "bytes": 976,
+      "sha256": "178079292fed05f0e937a924a8df473867b9b9dfecfd473c2702f183a019173d",
+      "executable": false
+    },
+    "iOS/ChannelsHostTests.swift": {
+      "bytes": 9826,
+      "sha256": "fdbbc186610d61bd6ac3a09c87362303cdb740facb529d010feeedef4a257366",
+      "executable": false
+    },
+    "iOS/ChannelsLifecycle.swift": {
+      "bytes": 2341,
+      "sha256": "134e9b5715e2bccba24b9b8677b64b72ca7eed3b80aa99454872d7e77246d2b1",
+      "executable": false
+    },
+    "iOS/ChannelsViewController.swift": {
+      "bytes": 7808,
+      "sha256": "3211b203c8bc7ca2aec0429a36f2085f930a8b03633dc22b526d2e312218e479",
+      "executable": false
+    },
+    "iOS/PrivacyInfo.xcprivacy": {
+      "bytes": 555,
+      "sha256": "8f441081d61a129b0334da46615c818941f71297e58c9ceaa67536ddc8ffbedc",
+      "executable": false
+    },
+    "iOS/PrivateChannelsClient.html": {
+      "bytes": 637744,
+      "sha256": "2e812870cb5d0047ee51d6cffb3c376c2523141f832c5260de0eba77a564e66b",
+      "executable": false
+    },
+    "start-local.cmd": {
+      "bytes": 1983,
+      "sha256": "8dc282013774883923d9321d5bd8a02995afefe4c0b4746342ca3d0ab4960f05",
+      "executable": false
+    },
+    "start-local.sh": {
+      "bytes": 2380,
+      "sha256": "9e3243a91378f0562d7d19fc5787719465e5e66477762ac36ce415a86366cc22",
+      "executable": true
+    }
+  },
+  "extras": {
+    "Dependencies/npm/003fa70f1150efb1060230f3016a179f22fe5a21f051717639cea19616945bfc.tgz": {
+      "bytes": 1141941,
+      "sha256": "84efd155bed93270286e793fc951be270b536cbd5b0eeb111f0fa3967201d698",
+      "executable": false
+    },
+    "Dependencies/npm/03aab70c7e3561fbc82eff03287616446c48438f41a93ccd0e3993372fdbcaa4.tgz": {
+      "bytes": 4302491,
+      "sha256": "14f728b9aca951aca99c60f9d6a1941d91a1e110e537304b99221c5f5b643277",
+      "executable": false
+    },
+    "Dependencies/npm/05890962b14ab33c7ddbcbaa189581faf05d8d37378ee6eb4e2128b8bfabcf48.tgz": {
+      "bytes": 151734,
+      "sha256": "fa6130ea2af09b313a1d1636ed1bbfb62af88177a315d12043c2f728b4242acb",
+      "executable": false
+    },
+    "Dependencies/npm/0c77deb1adf81472ad603e9e9d85dd5fd9edab6d0143b0ae050861bba4201c7b.tgz": {
+      "bytes": 608322,
+      "sha256": "872601793d27fede54afa4842ee90c697f2c7406e08481a67b78ed0e8474a79a",
+      "executable": false
+    },
+    "Dependencies/npm/10b792776fea4f91397eb315446766a83d1947128638c314bdc4cc387363746a.tgz": {
+      "bytes": 3254,
+      "sha256": "a8e2aad7f6ca2bc85381ad33d0781dd84a311e6f3d0004c108860a801e00a7c8",
+      "executable": false
+    },
+    "Dependencies/npm/1df5a484135381bd92dca2765e459a2ac0649346f0a090e296e2aadc1d257167.tgz": {
+      "bytes": 4829680,
+      "sha256": "7286c3611b6f1f4c4d9ec90adcbc478407ff0d28ead96567f361d53e67613e19",
+      "executable": false
+    },
+    "Dependencies/npm/29102d1dab738b6bf5d4b1bcf04014b9d62c1e0455079ef3b1a3cf67a2b146cc.tgz": {
+      "bytes": 418218,
+      "sha256": "2c7b9c881bda55177dce0a28b247ab9ec83f992fcc166f022b5840cf31403296",
+      "executable": false
+    },
+    "Dependencies/npm/2bb632ea2c1163bdd9ba511a01e81e6d4ad30ebab0f12e0e14f4c0f0406bb19c.tgz": {
+      "bytes": 28442,
+      "sha256": "09267ad08cfe300e6790c9b8dc3db079103b4700cc465a67779b15662fe9418c",
+      "executable": false
+    },
+    "Dependencies/npm/2bdc0bf5654e74a555dcba821a6e4400aeb41a65bfba92ba845ecdb05516ab42.tgz": {
+      "bytes": 10252489,
+      "sha256": "48b913856b0a9dc61c41e755db47c19b41d32b39eb07200617aee8ee173b4646",
+      "executable": false
+    },
+    "Dependencies/npm/3e0b9bcbddc18c71133fd42b12c0a0cfa6e5812c74a256e563c76a5ea057df2a.tgz": {
+      "bytes": 3320483,
+      "sha256": "ffa3b7561988ecf005bf73684c2a04364470f11c8c12834224bc8915d797467c",
+      "executable": false
+    },
+    "Dependencies/npm/45ddd8bf6d49fcb76dbb58ecefb722b7fbd286641dad5eb37ab964831fcc23df.tgz": {
+      "bytes": 28510,
+      "sha256": "2abf595a86b87dd22951218848ec4ad89c018db0e656716dc04b8b2f9290a0f4",
+      "executable": false
+    },
+    "Dependencies/npm/46d93a2a2585e194c0c310b4ea2ebfa4b367c56e41e08ccad1706a4947b5f148.tgz": {
+      "bytes": 34207,
+      "sha256": "e045f94c235c7adc50e77ba2a579c7bec41b496b6b47c3a7845f7c1e19959a88",
+      "executable": false
+    },
+    "Dependencies/npm/4bdc25ccffb6456dfd31192ae88b97e993f12ef36406f49a2dccb4c44ce9222b.tgz": {
+      "bytes": 4283627,
+      "sha256": "a96dbfa41d3ef5dbd1ef22b1c10d5187be9267e86093a870f06402a7ec931596",
+      "executable": false
+    },
+    "Dependencies/npm/5437766dbab0fffb0e7d1aee07161e07ba1b6fc9933f29fe07082a5e4d04635f.tgz": {
+      "bytes": 87152,
+      "sha256": "6756f3005b33a71933a803b3cd072fafd7f4eba50a837e54fc68527c75ffdd08",
+      "executable": false
+    },
+    "Dependencies/npm/65cff2ac2ed737d2ab4be5e77a82f73990b7cf27144d6c9113de37373acea1b5.tgz": {
+      "bytes": 211797,
+      "sha256": "264d32bb9c38466c8a4ca74653c4032b534348082e1c5c4b4aebbb17691e600c",
+      "executable": false
+    },
+    "Dependencies/npm/66804305190b927d30f36c23e188943444ec0f04ec3c88bb09c55f61b2d006da.tgz": {
+      "bytes": 11301666,
+      "sha256": "8b337c0f12bdd65c6377bee8a9457e0f9ad5684d738601af0557de550f4b6b66",
+      "executable": false
+    },
+    "Dependencies/npm/6c76347c032a7c5559ab22e419d704d811c3c9545c1cabed1b13fe033e29007c.tgz": {
+      "bytes": 11185715,
+      "sha256": "aebf2043dea481bfe914e5c5243c3cd988ab3b390a412340de0f96583938e866",
+      "executable": false
+    },
+    "Dependencies/npm/6e2ae45453597c9a0eabd501d4fa8f51bb5992f97c00adbd76dd60656389b6e6.tgz": {
+      "bytes": 36123097,
+      "sha256": "50fd651d93c21908f3b2c0638b3574ad13688fa3e3272ade6e3aa6f39c4e3f1c",
+      "executable": false
+    },
+    "Dependencies/npm/7625c9d2ed9ce82f44cd4822b441c2351821d354571170781801f0b647460dbb.tgz": {
+      "bytes": 4741809,
+      "sha256": "9573bb2233aab0f9ea7647d5cca9726113cc1768de61d66b17267f4db84488f6",
+      "executable": false
+    },
+    "Dependencies/npm/7926417c13e732e60bd8cfe8c33d1e46ab07961636021e36ba564d29aa373952.tgz": {
+      "bytes": 6000,
+      "sha256": "701865e18ff6c0e3ba778756ddef8db1dc05c00a901babe57bc7a0a7e0e82aa4",
+      "executable": false
+    },
+    "Dependencies/npm/7b09c49ed17c7dc463981c812b683c06775b6877f6b4da7948dc6f121b090d3e.tgz": {
+      "bytes": 13449,
+      "sha256": "89c1ac9c946ee8905a875837114528e97eeae35e03be3190584b2216af43e4a7",
+      "executable": false
+    },
+    "Dependencies/npm/7f1f904879825b70e53846e7163ae143b789961920a2a13f112b51678ef4f9d1.tgz": {
+      "bytes": 2967,
+      "sha256": "f6616e15e530ed552f9daa2d3ce71963947c6bc7c98c9b64fd3e673fd02622c6",
+      "executable": false
+    },
+    "Dependencies/npm/890689f3f1ae1f20e654adc3d3b483c80c8c91a859a10988d5b7d30d5271e01d.tgz": {
+      "bytes": 1452,
+      "sha256": "7da602a960bc17d09d3752a85466cf7241b4bc4a0909d25253632bbbc504eb66",
+      "executable": false
+    },
+    "Dependencies/npm/8ed3812cbea74f73ced4f8991d350119f7773bc0d169d13949ac4dad0e4a971a.tgz": {
+      "bytes": 10658185,
+      "sha256": "2b7fe05be9042551561fe37c9e5e9056d2dd44682593e236246a99c45698e673",
+      "executable": false
+    },
+    "Dependencies/npm/9975256302501200278532d782dd07e5998fbb212e5e8b33466aa01c42971c88.tgz": {
+      "bytes": 10239631,
+      "sha256": "4a04ab4ee5df406b2de7fa09e8c32bdb6992d759cb7d646e176e19bbd8f2d7ea",
+      "executable": false
+    },
+    "Dependencies/npm/999aa3534004e33be9f8886adb54a7738e7f330fda6358ed74d160497f2ae495.tgz": {
+      "bytes": 42720389,
+      "sha256": "a8666d744da9d64d22d9d76dbee2d911394ff6286833c0c28ccd063b268756f6",
+      "executable": false
+    },
+    "Dependencies/npm/9a05602532f31bfd3a566faba5fcf751eace9d924b74b871654d1f8bcd6e6ee0.tgz": {
+      "bytes": 475110,
+      "sha256": "e4fdf54226e020848c345f00efb9cd0fb698510e0365569103e11da894b3f27a",
+      "executable": false
+    },
+    "Dependencies/npm/9b0af72c0ea7ed489b00cdff00dacbc5be88048958a62ebcf3d297280d601a0e.tgz": {
+      "bytes": 9935,
+      "sha256": "4ce49e6df444e0e984000530452b68dae551d7f9aefe832dc6fbfbf583b0cc6a",
+      "executable": false
+    },
+    "Dependencies/npm/9ddbbda5960d097eb842b1f5f56c8e8fd4ccd4e7275534461e47da553e4c2f73.tgz": {
+      "bytes": 4802970,
+      "sha256": "abb6a7a895aaf2cc0df36fecc3bf0042479ffec51a643a056d54e9109f27db55",
+      "executable": false
+    },
+    "Dependencies/npm/9f243922f0bc4a95b190a279f74f9da994c36842f9eb85435afb5c433e4a4bc6.tgz": {
+      "bytes": 72736,
+      "sha256": "fda9035fe095281c69b64aaad618a77941e54812fa2a84a5b7a21d6490ae7a38",
+      "executable": false
+    },
+    "Dependencies/npm/a1a93f825e249276468644a77a379f083e8a44c83d8da5579dee9d3c0b631219.tgz": {
+      "bytes": 4434422,
+      "sha256": "1980cde09749094452b20d36ff267585ccb3f72749c7bc97291cd9996ccf5a2a",
+      "executable": false
+    },
+    "Dependencies/npm/a6d419d76a59917c703ae4f9753609ae3e26486484200776fabf500aa7aeb9e4.tgz": {
+      "bytes": 15664,
+      "sha256": "1f31649801150835cdc565a9020b226181de1ea39c9750e27688339aef099cdb",
+      "executable": false
+    },
+    "Dependencies/npm/a7e7aa4045b8a5a2fe09fb4a614dd6cf1922e8b43a168348250f4a35736fb76f.tgz": {
+      "bytes": 24523,
+      "sha256": "bc290a6265bd5b0480a1b39067d397f2954cfbab09c9f6eef61c4e7e0820ebba",
+      "executable": false
+    },
+    "Dependencies/npm/ad680f47bc1db6d591657537583a93b9963379f4933c1805b8afc1bb07d7b317.tgz": {
+      "bytes": 2523193,
+      "sha256": "48f4d742cb234dd6e4071df6940837c2cf10dae57e8d8d55e512c65c3090fc06",
+      "executable": false
+    },
+    "Dependencies/npm/b179816478049f5f9f4bc6e37fedaf81201681bb76a61d7e5b421d3d8c96fe23.tgz": {
+      "bytes": 4323046,
+      "sha256": "b3cffeaa165134f7da679c8619266953afd5f41641a254615a57e757f67c7336",
+      "executable": false
+    },
+    "Dependencies/npm/b1cd52d7bbf05fc9e19da639ae60255e5d48e39a1a7ae0ae369e49d6005d637f.tgz": {
+      "bytes": 190716,
+      "sha256": "02e2e18a99a90b02dad940851f59b7c3c5fd1ab79cbdece8595cb06328878159",
+      "executable": false
+    },
+    "Dependencies/npm/b212e3b4ddc57b542ba5edfb2e60dda8bee3d69a21f7c9861df9739693d81b42.tgz": {
+      "bytes": 38761782,
+      "sha256": "381ac24db4cd6e2c702be0b4c4304bcf8672abc8cf595702f50fbc7f026a1590",
+      "executable": false
+    },
+    "Dependencies/npm/c3a5628fbb4a31c13333c2503c93ee33cd0830e46fa14afa161eeefd24c173f1.tgz": {
+      "bytes": 715997,
+      "sha256": "29ee4d2418c0fb6ddc545c28c03ec80b701e345a3f779e50ae23cda0700b1682",
+      "executable": false
+    },
+    "Dependencies/npm/c7b2d4717789586980c86fd00321a330c050789239cd93e9f50940681b0f9f2c.tgz": {
+      "bytes": 251051,
+      "sha256": "8b95149c5d598fa3e74d4e762b364a60bd71db4784cf37265dcbb1766b568908",
+      "executable": false
+    },
+    "Dependencies/npm/cb932223f58b3784a2c1aebeffd646640531c2068d1225f6d028b485922b90bb.tgz": {
+      "bytes": 21475,
+      "sha256": "1ddeeb1adc100d9c1bd6470243b200c403e7f244cfcac80342611161de65a65a",
+      "executable": false
+    },
+    "Dependencies/npm/d72344aaa96a0ba71548a55bac18a572c92a6b2eff8997e7b71168864b30f930.tgz": {
+      "bytes": 141461,
+      "sha256": "032415e4421ff53d111734cbb9c853c18d52e9f424c6e8daa355f25d46044cbf",
+      "executable": false
+    },
+    "Dependencies/npm/d80652ddcc2054ce74f868bc2f2fdd71e54b91f038452a3a7a9889108c25563a.tgz": {
+      "bytes": 11622209,
+      "sha256": "d1765962e9176fda231636bcf6e7b42ac0db538dcf52f01c93786a6cd27a1c60",
+      "executable": false
+    },
+    "Dependencies/npm/d9bf5e0543e2566ea41788050cf3291d53e64a61e0a0f4acf1d15c818d7bb16d.tgz": {
+      "bytes": 23108,
+      "sha256": "555b6f49224afcf6b2c5a9aea7cd34a7f443f395b10532bc5580022d57aa51f5",
+      "executable": false
+    },
+    "Dependencies/npm/e5fd079790cb3e163923cc5e918f4bc8a28749dc2a838012d01a9229c713dfbb.tgz": {
+      "bytes": 83072,
+      "sha256": "831f5fd5f16fa7708e68a32432caea10e7c6ebe6232fadb4880ef4b2b7644d3c",
+      "executable": false
+    },
+    "Dependencies/npm/f459bd7b3798f3bb897c856f08d17458f750df6b8d941851972daaaaabcb200f.tgz": {
+      "bytes": 708405,
+      "sha256": "e6b0ce02b84d892e2e33e403485e7f3d6c29e2be6df65daf44d89ba564139745",
+      "executable": false
+    },
+    "Dependencies/npm/f86aff88c0f243eb8d958200d368b371cfd9214f30262bb9f866586d1d27b743.tgz": {
+      "bytes": 5449,
+      "sha256": "940450fb4158bddc23ae156432a67338a4d7ab6a585b639c61b3b0a14d2bac24",
+      "executable": false
+    },
+    "Dependencies/npm/f9acca71ba276b5dd768e12621042f78bda6892653ba0ea826ac4a375e6d3fd0.tgz": {
+      "bytes": 2886,
+      "sha256": "8ef14b9b397e339db89db97881fb714f49319d8f0eb1275901f45567b28f9dac",
+      "executable": false
+    },
+    "Dependencies/npm/f9adc858f28132568f8b5a9384c4f43fcc0ac5341b093513c84e5c9ab03bfb1b.tgz": {
+      "bytes": 26280,
+      "sha256": "f68e18a5a766ccb016ec6e2454335daaf25dbdc509e117cbfa695d96ada8f029",
+      "executable": false
+    },
+    "Dependencies/npm/fbd0aae057146078679b770390c81aa797b59a19a698585e6e06b16bac74cb1e.tgz": {
+      "bytes": 4109,
+      "sha256": "b1b7a945b52685269083425216d6597e33d97bf21699d656e92fdb3eb5210a85",
+      "executable": false
+    },
+    "Dependencies/npm/fdf599a638d0e37f1e7ec45a21d9d741d9955a6ab3b48bc636f308230946ee22.tgz": {
+      "bytes": 174245,
+      "sha256": "71d9220b2cab59f8c3a67dda7eca0329206a16b417cd50a1a06974a32bd09a71",
+      "executable": false
+    },
+    "Dependencies/rust-sources.tar.gz": {
+      "bytes": 25925332,
+      "sha256": "8dd7e14f1621aedf68f8d917ddd02ac172a704d2f4ce5dc9c837a3c0309b13a3",
+      "executable": false
+    },
+    "Desktop/Runtimes/electron-v45.8.0-darwin-arm64.zip": {
+      "bytes": 121165120,
+      "sha256": "1eab22e1101e3e3ef23e8a6972a9cf8c10c8e3b0d20609256ab6e6d96166db31",
+      "executable": false
+    },
+    "Desktop/Runtimes/electron-v45.8.0-darwin-x64.zip": {
+      "bytes": 125425763,
+      "sha256": "e04599b69bab34a497562412bd193d325c8083a6bd55d59cabfe95426220777f",
+      "executable": false
+    },
+    "Desktop/Runtimes/electron-v45.8.0-linux-arm64.zip": {
+      "bytes": 125186641,
+      "sha256": "a210f761cc141ddf817c4990c67bbef1c159f4bccc7e4137e65511128738e1b0",
+      "executable": false
+    },
+    "Desktop/Runtimes/electron-v45.8.0-linux-x64.zip": {
+      "bytes": 124245609,
+      "sha256": "3cd5f5ac6fceb1a79f4ec6c581ae533f254303836680a9a4144a1fafe889a9e3",
+      "executable": false
+    },
+    "Desktop/Runtimes/electron-v45.8.0-win32-arm64.zip": {
+      "bytes": 156264673,
+      "sha256": "239f7862a76788d64ea69d36599cd85abf0da0b50861b1d251b98b25cd187e25",
+      "executable": false
+    },
+    "Desktop/Runtimes/electron-v45.8.0-win32-x64.zip": {
+      "bytes": 158587363,
+      "sha256": "5fb3a836730c6252f53240e0ba40d0d4bfad652760e8c2975331f4d3329aa025",
+      "executable": false
+    },
+    "Desktop/start-desktop.cmd": {
+      "bytes": 1389,
+      "sha256": "6000fb48902d5c045142687af77a92a7cf9ed472d22b97a5e279ecbcea41d62e",
+      "executable": false
+    },
+    "Desktop/start-desktop.sh": {
+      "bytes": 1815,
+      "sha256": "22881d803bde117b8340c6723c596f3101724c202bc5c716568e5d5b9cf59699",
+      "executable": true
+    },
+    "References/Signal-Android.tar.gz": {
+      "bytes": 32388345,
+      "sha256": "a38969aba7a78698f86f2f4eed83957dc4381f4a766f9013bc04c3f7a19b2214",
+      "executable": false
+    },
+    "References/Signal-Desktop.tar.gz": {
+      "bytes": 101376726,
+      "sha256": "b6b4efcd24b3b79473a04e6d6a44df807e1dc1ac7f64937b9862680998c66107",
+      "executable": false
+    },
+    "References/Signal-Server.tar.gz": {
+      "bytes": 1452158,
+      "sha256": "a47963f4493a450d6958c56448227f776bea80808862ecccdf6e95f3ec985ce7",
+      "executable": false
+    },
+    "References/Signal-iOS.tar.gz": {
+      "bytes": 21481008,
+      "sha256": "763d0f0d89a7ba9dcec14c81815a5cd73f615699c4c9de5e162ac849e5bed387",
+      "executable": false
+    },
+    "References/libsignal-node.tar.gz": {
+      "bytes": 3366346,
+      "sha256": "7f0c0b1487ad3d4783ac1fafb49f99512f059ada0f5fefca770895441adbecda",
+      "executable": false
+    },
+    "References/libsignal.tar.gz": {
+      "bytes": 3960897,
+      "sha256": "e2ad8b88bd47cd1dada168f4dfc479d204574b02a524356cef2cd3ccd0c6028b",
+      "executable": false
+    },
+    "References/spqr.tar.gz": {
+      "bytes": 150149,
+      "sha256": "49247bcc65d5a0d52ba9a959d7ddb7942eaaf19640810e2e49a85c7d1c0204c1",
+      "executable": false
+    },
+    "Runtimes/Node/node-v24.22.3-darwin-arm64.tar.gz": {
+      "bytes": 53084299,
+      "sha256": "ff6e17d4874b76d272212b908cc020d6e815fba5a6c7eaaa06add725840307fd",
+      "executable": false
+    },
+    "Runtimes/Node/node-v24.22.3-darwin-x64.tar.gz": {
+      "bytes": 54395976,
+      "sha256": "977614af0504c81045e7fd85596dbca0e5f951b96681516dadafedcca8c447f7",
+      "executable": false
+    },
+    "Runtimes/Node/node-v24.22.3-linux-arm64.tar.xz": {
+      "bytes": 30991864,
+      "sha256": "6e51a2ada00f0011cc266f65d98922b403d7ad88f809ca2aa615a5fe1ce6e86c",
+      "executable": false
+    },
+    "Runtimes/Node/node-v24.22.3-linux-x64.tar.xz": {
+      "bytes": 32064292,
+      "sha256": "4f2b175a6d53a5c617a80dba2676238a0688cef28c6da4eba35c7d844e66fcfb",
+      "executable": false
+    },
+    "Runtimes/Node/node-v24.22.3-win-arm64.zip": {
+      "bytes": 33802073,
+      "sha256": "b3cc74a295b39d4f273271e96f58c06dd2b35757ca12abec64c7d0598b434f14",
+      "executable": false
+    },
+    "Runtimes/Node/node-v24.22.3-win-x64.zip": {
+      "bytes": 37762649,
+      "sha256": "e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f",
+      "executable": false
+    }
+  }
+}

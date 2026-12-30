@@ -1,0 +1,19 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "verifier": "native",
+  "transport": "OHTTP loopback",
+  "distinctSubscriptions": 1024,
+  "successfulIssuanceChecks": 1024,
+  "encryptedHttpRequests": 2048,
+  "acceptedPresentations": 1024,
+  "verifiedAndDecryptedTimedPosts": 1024,
+  "postRows": 1,
+  "attachmentRows": 1,
+  "gatewayWorkers": 2,
+  "maximumReadsInFlight": 8,
+  "setupSeconds": 0.154,
+  "readElapsedSeconds": 41.089,
+  "readsPerSecond": 24.92,
+  "scope": "One synthetic ledger and signed three-day post. Local bulk enrollment, common verified invitation checkpoint. Fresh client cache per ticket. Loopback HTTP with OHTTP directly to local gateways. Each successful cursor read requires credential issuance, randomized proof, signature, chain and plaintext checks. Times include host contention and any pauses. No separate relay, TLS, WAN, mobile devices or simultaneous audience. Counts cover completed ranges."
+}

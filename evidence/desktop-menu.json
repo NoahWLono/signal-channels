@@ -1,0 +1,33 @@
+{
+  "base": "2ad75a9dd52da7ff64b042232400183c406ed4a3",
+  "platform": "linux",
+  "electron": "45.8.0",
+  "checkedTemplates": [
+    "darwin",
+    "win32",
+    "linux"
+  ],
+  "hiddenDuringSetup": true,
+  "hiddenBeforeAccountReady": true,
+  "staleMenuClickIgnored": true,
+  "otherFrameRejected": true,
+  "channelSenderRejected": true,
+  "storageMarkersCleared": true,
+  "failedCleanupBlockedAccess": true,
+  "interruptedRetryStayedClosed": true,
+  "duplicateOpensReuseWindow": true,
+  "isolatedSession": true,
+  "rendererSandbox": true,
+  "secureEntry": true,
+  "destroyedOn": [
+    "hide",
+    "setup",
+    "account",
+    "did-navigate",
+    "render-process-gone",
+    "lock-screen",
+    "suspend",
+    "closed"
+  ],
+  "scope": "Isolated Electron process with the patched host's menu, IPC handlers, window module and assets. The test supplies translated File labels, config storage, a simulated failure to remove the pending flag, IPC senders, setup and account state, navigation, process loss and power events. Platform names select menu templates only. No registration, production service, signed installer or other operating system."
+}

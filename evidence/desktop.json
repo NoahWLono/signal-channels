@@ -1,0 +1,16 @@
+{
+  "simulatedSystemLockDestroysWindow": "pass",
+  "independentTimedPost": "pass",
+  "independentAuthorReadOnly": "pass",
+  "version": "45.8.0",
+  "platform": "linux",
+  "origin": "channellocal://client/index.html",
+  "secureContext": true,
+  "sessionSpellchecking": false,
+  "nodeExposed": false,
+  "publishLockUnlock": "pass",
+  "relaunch": "pass",
+  "profileStartsLocked": true,
+  "processes": 2,
+  "scope": "Standalone Electron on a virtual display with a disposable profile and loopback service. Screen lock signal simulated. No signed installer or host Signal account."
+}

@@ -1,0 +1,58 @@
+{
+  "androidApi": 35,
+  "androidWebView": "124.0.6367.219",
+  "device": "Android 15 AOSP Automated Test Device x86_64, Linux software emulation, two virtual CPUs and requested Lavapipe graphics.",
+  "originalUnsignedSha256": "977352ee5e20e93a304664d5f11ac6f113acb326493afe675634c4c05c542fc3",
+  "temporaryPackagesInstalled": 2,
+  "sameDex": true,
+  "sameAssets": 7,
+  "phasesStarted": [
+    "launch",
+    "secure-entry"
+  ],
+  "rendererExitCode": 5,
+  "instrumentationFailure": "ViewClosed",
+  "profileCreated": false,
+  "timedDeliveryVerified": false,
+  "packagesAndPortRemoved": true,
+  "hostObservation": "The instrumentation reported a closed activity or view before the setup screen was confirmed. It returned the managed ViewClosed result. The old host on API 35 terminated without handling renderer loss. This check did not complete setup or delivery.",
+  "standaloneControls": [
+    {
+      "device": "API 34 AOSP automated test image, x86_64, one virtual CPU. Two runs including one after clock alignment.",
+      "runs": 2,
+      "webView": "113.0.5672.136",
+      "result": {
+        "androidApi": 34,
+        "compiled": true,
+        "executed": true,
+        "observed": [
+          "LAUNCH",
+          "LOAD",
+          "CRASH"
+        ],
+        "success": false,
+        "testPackageRemoved": true,
+        "scope": "Standalone WebView control, no Channels resources. Local HTML first, then script evaluation and an empty WebAssembly module. No INTERNET permission."
+      }
+    },
+    {
+      "device": "Same two-CPU image as the host recheck.",
+      "runs": 1,
+      "webView": "124.0.6367.219",
+      "result": {
+        "androidApi": 35,
+        "compiled": true,
+        "executed": true,
+        "observed": [
+          "LAUNCH",
+          "LOAD",
+          "CRASH"
+        ],
+        "success": false,
+        "testPackageRemoved": true,
+        "scope": "Standalone WebView control, no Channels resources. Local HTML first, then script evaluation and an empty WebAssembly module. No INTERNET permission."
+      }
+    }
+  ],
+  "scope": "Aggregate record from disposable devices. The test host uses its own application ID, key and app-scoped CA. The guest UTC clock was set before instrumentation. The independent control has no network permission or Channels code. These observations do not establish a root cause or hardware behavior."
+}

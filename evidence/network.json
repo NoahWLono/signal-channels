@@ -1,0 +1,48 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "readerStates": 32,
+  "duplicateJoinRequests": 64,
+  "subscriptions": 32,
+  "joinBurstMs": 3238.6,
+  "gatewayWorkers": 2,
+  "verifier": "Wasm",
+  "separateRelay": true,
+  "signedPostDeliveries": 128,
+  "remainingAfterLeave": 0,
+  "rounds": [
+    {
+      "postBytes": 32,
+      "disappearingAfterDays": 0,
+      "readers": 32,
+      "medianMs": 3660,
+      "p95Ms": 3888.6,
+      "maxMs": 3888.6
+    },
+    {
+      "postBytes": 256,
+      "disappearingAfterDays": 0,
+      "readers": 32,
+      "medianMs": 1878,
+      "p95Ms": 1926.1,
+      "maxMs": 1926.2
+    },
+    {
+      "postBytes": 2048,
+      "disappearingAfterDays": 3,
+      "readers": 32,
+      "medianMs": 2333.7,
+      "p95Ms": 2462.7,
+      "maxMs": 2463.1
+    },
+    {
+      "postBytes": 4096,
+      "disappearingAfterDays": 3,
+      "readers": 32,
+      "medianMs": 3559.3,
+      "p95Ms": 3629.4,
+      "maxMs": 3629.4
+    }
+  ],
+  "scope": "Disposable loopback, one Node client process, 32 parallel reader states, independent credential caches, end-to-end OHTTP, issuance on initial reads, fresh proof per page, signature verification and decryption. Includes host contention. No WAN, mobile OS or production throughput claim."
+}

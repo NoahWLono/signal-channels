@@ -1,0 +1,68 @@
+{
+  "platform": "linux",
+  "node": "v24.22.3",
+  "unit": "bytes",
+  "credentialSeconds": 900,
+  "shortTextBytes": 160,
+  "longTextBytes": 4096,
+  "postsPerPage": 24,
+  "measurements": {
+    "join": {
+      "request": 1188,
+      "response": 1110
+    },
+    "issue": {
+      "request": 1188,
+      "response": 1110
+    },
+    "empty": {
+      "request": 1188,
+      "response": 1110
+    },
+    "write_short": {
+      "request": 2212,
+      "response": 1110
+    },
+    "short": {
+      "request": 1188,
+      "response": 2134
+    },
+    "write_long": {
+      "request": 8356,
+      "response": 1110
+    },
+    "long": {
+      "request": 1188,
+      "response": 8278
+    },
+    "write_timed": {
+      "request": 4260,
+      "response": 1110
+    },
+    "timed": {
+      "request": 1188,
+      "response": 4182
+    },
+    "write_timedLong": {
+      "request": 9380,
+      "response": 1110
+    },
+    "timedLong": {
+      "request": 1188,
+      "response": 9302
+    },
+    "page": {
+      "request": 1188,
+      "response": 172158
+    },
+    "timedPage": {
+      "request": 1188,
+      "response": 208006
+    },
+    "leave": {
+      "request": 1188,
+      "response": 1110
+    }
+  },
+  "scope": "Synthetic loopback Node client and gateway, one sample per exchange, verified reads. Frozen test clock inside one credential interval. OHTTP request and response bodies only. Excludes outer HTTP headers, TLS, transport, preflight, errors, retries and secondary hops. Sizes can change with encoding, padding and message content."
+}

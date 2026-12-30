@@ -1,0 +1,33 @@
+[
+  {
+    "chromium": "156.0.8078.79",
+    "webkit": "26.5"
+  },
+  "Independent local QR decoder recovered the exact invite",
+  "WebKit independently followed and decrypted a Chromium post",
+  "Linked mobile reader, one slot and invite reset",
+  "Passphrase unlock, offline cache and durable outbox after reload",
+  "Custom three-day setting survives restart. One minute elapsed on Chromium and offline WebKit. Both removed the post and received the next update.",
+  "Text-only rendering, unlink, final close and lock",
+  "Local passphrase replacement preserves encrypted state and locks the second open tab",
+  {
+    "receivedByLocalServer": {
+      "Chromium": {
+        "controlCookies": 2,
+        "config": 2,
+        "tunnel": 18,
+        "cookie": 0,
+        "referer": 0,
+        "authorization": 0
+      },
+      "WebKit": {
+        "controlCookies": 1,
+        "config": 1,
+        "tunnel": 11,
+        "cookie": 0,
+        "referer": 0,
+        "authorization": 0
+      }
+    }
+  }
+]

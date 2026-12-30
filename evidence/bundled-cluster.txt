@@ -1,0 +1,19 @@
+✔ two gateway processes, separate relay and overlapping end-to-end clients (22507.710743ms)
+✔ packaging accepts only public HTTPS service settings, with no secret in build errors (8150.855563ms)
+✔ gateway startup rejects corrupt and mismatched secrets without printing them (2168.295845ms)
+✔ plain HTTP roles reject an external bind before reading or generating private configuration (2978.515044ms)
+✔ cache coalesces concurrent authorized pages, rejects unverified reads and never caches errors or membership checks (31.30719ms)
+✔ two isolated gateway hosts, separate TLS 1.3 ledger, shared membership and publisher state (12484.159293ms)
+✔ ledger initialization is explicit, exclusive and separate from gateway secrets (4609.377919ms)
+✔ an existing pair of service pins prevents silent key replacement or database recreation (4004.060746ms)
+✔ startup and offline checks enforce the schema beyond a version number (754.815848ms)
+✔ a provisioned service refuses a counter mismatch and accepts the checked snapshot (1510.13937ms)
+✔ legacy admission schema migrates without changing definitions or shadowing unexpected data (103.748791ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 70368.162016

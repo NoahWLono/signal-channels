@@ -1,0 +1,35 @@
+{
+  "browser": "156.0.8078.79",
+  "scope": "Local HTTPS, separate origins, disposable certificate authority and fixed synthetic bytes. Every response must match its full expected contents with an active signal and end of stream. No Channels assets, protocol, service or account.",
+  "requestBytes": 1188,
+  "replyBytes": 1110,
+  "tests": [
+    {
+      "mode": "bytes",
+      "http": [
+        "h2"
+      ],
+      "verifiedAtEnd": 80,
+      "canceledAfterFullBody": 0,
+      "finishedEvents": 80
+    },
+    {
+      "mode": "reader",
+      "http": [
+        "h2"
+      ],
+      "verifiedAtEnd": 80,
+      "canceledAfterFullBody": 18,
+      "finishedEvents": 62
+    },
+    {
+      "mode": "release",
+      "http": [
+        "h2"
+      ],
+      "verifiedAtEnd": 80,
+      "canceledAfterFullBody": 27,
+      "finishedEvents": 53
+    }
+  ]
+}

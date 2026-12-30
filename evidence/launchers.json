@@ -1,0 +1,22 @@
+{
+  "platform": "Linux x64",
+  "comparedArchiveFiles": 24,
+  "scope": "Both launchers extracted from the full review ZIP with matching runtime digests and byte comparisons against a clean build. Private display and home on Linux. No physical device, Windows or macOS launch.",
+  "service": {
+    "runtime": "Node 24.22.3 bundled",
+    "listener": "IPv4 loopback",
+    "health": 204,
+    "assetsChecked": 4,
+    "connectionFields": 3,
+    "privateFileMode": true,
+    "gracefulShutdown": true,
+    "temporaryRuntimeRemoved": true
+  },
+  "desktop": {
+    "runtime": "Electron 45.8.0 bundled",
+    "visibleWindow": "1120x780",
+    "privateProfile": true,
+    "gracefulShutdown": true,
+    "temporaryRuntimeRemoved": true
+  }
+}

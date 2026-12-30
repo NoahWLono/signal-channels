@@ -1,0 +1,39 @@
+{
+  "engines": [
+    {
+      "engine": "chromium",
+      "version": "156.0.8078.79",
+      "width": 1240,
+      "scenarios": 12,
+      "renewalIntervals": [
+        150,
+        120,
+        125,
+        180,
+        150
+      ],
+      "externalRequests": 0,
+      "reflow": "PASS",
+      "estimates": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "width": 350,
+      "scenarios": 12,
+      "renewalIntervals": [
+        150,
+        120,
+        125,
+        180,
+        150
+      ],
+      "externalRequests": 0,
+      "reflow": "PASS",
+      "estimates": "PASS"
+    }
+  ],
+  "calculatorSHA256": "2012ab012e7ea911fe123eed3be56b152b76f9ce30e5010e6be3f341c55879bc",
+  "axeChromiumViolations": 0,
+  "scope": "Self-contained worksheet, simulated loopback origin. Arithmetic uses the captured message sizes. No traffic projection is a service capacity result."
+}

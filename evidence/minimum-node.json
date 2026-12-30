@@ -1,0 +1,46 @@
+{
+  "platform": "linux-x64",
+  "node": "v24.14.0",
+  "source": "https://nodejs.org/dist/v24.14.0/node-v24.14.0-linux-x64.tar.xz",
+  "archiveSha256": "41cd79bb7877c81605a9e68ec4c91547774f46a40c67a17e34d7179ef11729df",
+  "executableSha256": "e237a2839d0cbdc9a9a2adda1a184afc0f5b20306ffbe923af5686550472d8a8",
+  "sourceTests": {
+    "tests": 41,
+    "pass": 41,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "packagedTests": {
+    "tests": 11,
+    "pass": 11,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "packagedDigests": {
+    "server.mjs": "4951dd3c2827c38719098a4c7379105da99f3dcee9b627b418221e7c6ad07042",
+    "admin.mjs": "126d622733d355771ad534a90b3c50bd6bda21754a827dd48779ce482d5a58ca"
+  },
+  "https": {
+    "node": "v24.14.0",
+    "caddy": "2.6.2",
+    "serviceProcesses": 3,
+    "proxyProcesses": 2,
+    "edgeTls": "1.3",
+    "gatewayTls": "1.3",
+    "ledger": "mutual TLS 1.3",
+    "preprovisionedLedger": true,
+    "privatePathsHidden": true,
+    "accessControlPreflight": true,
+    "timedTextBytes": 4096,
+    "verifiedDecryption": true,
+    "invitationResetAndLeave": true,
+    "upstreamOutageStatus": 502,
+    "selectedLogMarkersAbsent": true,
+    "scope": "Loopback only. Caddy site templates with ephemeral certificates, private binds and random ports. OHTTP, independent relay, gateway and private ledger processes. Test CA trusted only for this run. No public DNS, production certificates, remote networks or operator isolation."
+  },
+  "scope": "Test with the minimum supported runtime and the same dependencies and packaged JS. The packaged tests rerun part of the source suite. No claim of upstream security support, a separate rebuild on this runtime or compatibility with every patch version. This runtime reported the Node SQLite experimental warning."
+}

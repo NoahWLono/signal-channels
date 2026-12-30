@@ -1,0 +1,28 @@
+# Run on the independent relay host. No HTTP access log.
+# Caddy's default error logger can include requests even without access logging.
+{
+	log {
+		exclude http.log.access http.log.error
+	}
+}
+
+{$RELAY_DOMAIN} {
+	tls {
+		protocols tls1.3
+	}
+	header -Server
+	@tunnel path /ohttp
+	handle @tunnel {
+		request_body {
+			max_size 16384
+		}
+		reverse_proxy 127.0.0.1:4317 {
+			header_up X-Channels-Peer {remote_host}
+			header_up -Forwarded
+			header_up -X-Forwarded-*
+			header_up -Cookie
+			header_up -Authorization
+		}
+	}
+	respond 404
+}

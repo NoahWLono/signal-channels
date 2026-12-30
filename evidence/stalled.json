@@ -1,0 +1,60 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "serviceSHA256": "4951dd3c2827c38719098a4c7379105da99f3dcee9b627b418221e7c6ad07042",
+  "sourceSHA256": "fd8e261429255d4b7a6798600b2ef4f546508ef91a7adc35e712fdd76abd3cbf",
+  "runs": [
+    {
+      "pauseMs": 900,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "elapsedMs": 1111,
+      "heldMs": 903,
+      "timeouts": 0,
+      "timerMs": 60000,
+      "observedMs": 67666,
+      "firstPublish": "accepted",
+      "receivedForPublish": 1,
+      "postsBeforeRetry": 2,
+      "bodiesBeforeRetry": 1,
+      "visibleBeforeExpiry": [
+        0,
+        1
+      ],
+      "bodiesAfterRetry": 0,
+      "stableTipOnRetry": true,
+      "positionsAfterRecovery": [
+        0,
+        2
+      ],
+      "signedPosts": 3,
+      "remaining": 0
+    },
+    {
+      "pauseMs": 6300,
+      "idleMs": 5000,
+      "bufferMs": 1000,
+      "elapsedMs": 6396,
+      "heldMs": 6337,
+      "timeouts": 1,
+      "timerMs": 60000,
+      "observedMs": 61555,
+      "firstPublish": "NETWORK",
+      "receivedForPublish": 0,
+      "postsBeforeRetry": 1,
+      "bodiesBeforeRetry": 0,
+      "visibleBeforeExpiry": [
+        0
+      ],
+      "bodiesAfterRetry": 0,
+      "stableTipOnRetry": true,
+      "positionsAfterRecovery": [
+        0,
+        2
+      ],
+      "signedPosts": 3,
+      "remaining": 0
+    }
+  ],
+  "scope": "Two temporary services on loopback. Source clients and the packaged local service with its portable credential verifier. OHTTP without a separate relay, proxy or TLS. A test-only wrapper holds the service event loop once. One real minute elapses per case. Results depend on scheduling, idle timers and socket reuse. No verification-worker shutdown."
+}

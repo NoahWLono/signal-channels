@@ -1,0 +1,29 @@
+{
+  "package": "org.privatechannels.app",
+  "host": "Robolectric 4.16",
+  "apiLevels": [
+    35,
+    36
+  ],
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "checks": [
+    "onlyPostAndPreflightCanLeave",
+    "onlyTheLocalDocumentCanNavigate",
+    "packagedResourcesAreReadableAndNoStore",
+    "rendererLossClosesOnlyChannelsAndDiscardsView",
+    "standaloneSecuritySettings"
+  ],
+  "matchingClientAssets": 7,
+  "packagesChecked": [
+    "Channels-debug.apk",
+    "channels.apk",
+    "channels-unsigned.apk"
+  ],
+  "evaluationApkSha256": "e7dbfa8fdbb8c9608707ba5e67d6dad30e126b024d4115f45d425280955cbcfb",
+  "signedAndUnsignedDexSha256": "f067d2cb2a2586f20f05b2d4513076cc38f9d0c6ee7d6d1114ef89f195e88618",
+  "unsignedApkSha256": "977352ee5e20e93a304664d5f11ac6f113acb326493afe675634c4c05c542fc3",
+  "scope": "Standalone host JVM tests on Android 15 and 16 models. Both packaging routes contain the same client bytes. Robolectric does not run the real Android WebView or a physical device."
+}

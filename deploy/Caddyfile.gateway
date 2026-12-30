@@ -1,0 +1,25 @@
+# Run separately. Permit only the relay's known egress CIDR.
+# Caddy's default error logger can include requests even without access logging.
+{
+	log {
+		exclude http.log.access http.log.error
+	}
+}
+
+{$GATEWAY_DOMAIN} {
+	tls {
+		protocols tls1.3
+	}
+	header -Server
+	@allowed {
+		remote_ip {$RELAY_CIDR}
+		path /ohttp
+	}
+	handle @allowed {
+		request_body {
+			max_size 16384
+		}
+		reverse_proxy 127.0.0.1:4318
+	}
+	respond 404
+}

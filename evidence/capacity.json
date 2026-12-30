@@ -1,0 +1,23 @@
+{
+  "test": "SQLite capacity, one channel",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "slots": 5000000,
+  "batch": 5000,
+  "competingFinalJoins": 8,
+  "winners": 1,
+  "deniedFull": 7,
+  "schema": 3,
+  "bulkAdmissionSeconds": 1493.01,
+  "sqliteBytes": 571711488,
+  "duplicateIdempotent": true,
+  "overflow": "FULL",
+  "databaseConstraint": "PASS",
+  "restart": "PASS",
+  "leaveAndRefill": "PASS",
+  "quickCheck": "ok",
+  "signedOpaqueEnvelopePublishMs": 205.84,
+  "hotSingleCredentialReads": 10000,
+  "hotReadMs": 12669.34,
+  "scope": "Batched random 32-byte commitments via Store.admit, eight worker threads use separate SQLite connections for the final slot. Local, no network or OHTTP. Synthetic envelope. Not simultaneous users."
+}

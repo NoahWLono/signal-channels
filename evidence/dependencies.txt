@@ -1,0 +1,2 @@
+PASS  CycloneDX 1.6 JSON schema with format checks
+279 distinct lockfile components, 194 Rust packages, 111 distinct upstream notice texts

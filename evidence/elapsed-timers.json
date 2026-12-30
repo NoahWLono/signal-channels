@@ -1,0 +1,44 @@
+{
+  "node": "v24.22.3",
+  "caddy": "2.6.2",
+  "serviceProcesses": 3,
+  "proxyProcesses": 2,
+  "edgeTls": "1.3",
+  "gatewayTls": "1.3",
+  "ledger": "mutual TLS 1.3",
+  "preprovisionedLedger": true,
+  "privatePathsHidden": true,
+  "accessControlPreflight": true,
+  "timedTextBytes": 4096,
+  "verifiedDecryption": true,
+  "invitationResetAndLeave": true,
+  "upstreamOutageStatus": 502,
+  "selectedLogMarkersAbsent": true,
+  "elapsedTimers": {
+    "timerSeconds": 28800,
+    "observedSeconds": 28809,
+    "waitingAfterSetupSeconds": 28808,
+    "pollSeconds": 150,
+    "refreshes": 193,
+    "utcCredentialWindows": 33,
+    "singleExchangeRefreshes": 160,
+    "multipleExchangeRefreshes": 33,
+    "encryptedActiveReaderRequests": 226,
+    "linkedRenewalRejectedAfterDeparture": true,
+    "noExpiredBodyOnWire": true,
+    "originalSignedHeadersUnchanged": true,
+    "encryptedBodyRows": [
+      2,
+      1
+    ],
+    "visiblePostsAfterCatchUp": [
+      0,
+      2
+    ],
+    "prunedOnVaultUnlock": true,
+    "verifiedThroughGap": true,
+    "remaining": 0,
+    "scope": "Real elapsed time over the local TLS fixture. One continuously polling client, its encrypted in-memory vault snapshot, an offline reader and a departing linked subscription. No UI, suspended OS or physical device."
+  },
+  "scope": "Loopback only. Caddy site templates with ephemeral certificates, private binds and random ports. OHTTP, independent relay, gateway and private ledger processes. Test CA trusted only for this run. No public DNS, production certificates, remote networks or operator isolation."
+}

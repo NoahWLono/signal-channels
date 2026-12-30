@@ -1,0 +1,8 @@
+{
+  "sourceSchema": 1,
+  "targetSchema": 3,
+  "subscribers": 5000000,
+  "readSpots": 5,
+  "overflow": "FULL",
+  "archiveVerification": "PASS"
+}

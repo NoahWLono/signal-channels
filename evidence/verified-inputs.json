@@ -1,0 +1,31 @@
+{
+  "sourceSHA256": {
+    "engine/Cargo.lock": "1921c9ad1b855280684163686be154b0958a2f15b83e5769188890e6c6d360ee",
+    "engine/pkg/sender.d.ts": "acad56bed37c895022752693386d3797f525551e8af829f73196bfb1127bd017",
+    "engine/pkg/sender.js": "c88e1d19ee5d35ffa905d5770c2cdd005c05030caa8ca9a8fa8914905c67d50d",
+    "engine/pkg/sender_bg.wasm": "789fcc25d7a34e30f065eba5436c01805ba29f4d076f7560057d54875b56a94f",
+    "engine/pkg/sender_bg.wasm.d.ts": "367af48b7d0512164413cdd7f97e2f4eaa155c5e585c7ee24f0a4414d9bc711d",
+    "engine/src/access.rs": "ab5e91b998508ea2a4a2d857e39a1e3e627b04c122e657326d6d41ebed0d2feb",
+    "engine/src/lib.rs": "6d7d6a8e958d655cac4831929e090fa77052bf9f2208956e78176b7467435e66",
+    "native/Cargo.lock": "40d3369290707666ad82588b873b9f12cb66c51962f6ab523ebb1dfb90e51586",
+    "native/src/main.rs": "b0f687663bde74598377d31f6c82ce1aa37ee5257bc31f0b11c4ca268545645c",
+    "package-lock.json": "8e4299e2bf00e068b435944792d37552141fa92ace47963ed4ebebca4aa9e15a",
+    "src/access.ts": "d0688ba105a15d637c773817ad68851a7d2802f4651064a29e385919ae88a124",
+    "src/admin.ts": "935531cc6f97303fd061b5151d4c0edb8ebb2718f0c48330950a8a27f7a31bfd",
+    "src/bounds.ts": "a2389869dfbecc1c50595856ca734b0db1379e9c818d4cf8830a11e25115d38d",
+    "src/client.ts": "dac0a6a83d4cf0eb7348cf7ec0f7bf85eaddd7be9a834c058292c5eb6c5682a9",
+    "src/disappearing.ts": "9a1170b3dcf936c6ccf4e24d875661346413f79903256a665768f5aea7042429",
+    "src/http.ts": "6aab585e338f722e22c713ebef38e511b08c531528c1224ee3ffae8caf7927cb",
+    "src/ledger.ts": "2ef46683a3b914de990964abbd513dbcee941d29a0fb2bae27bfcd6970e163f5",
+    "src/main.ts": "99c4fbda92a529adf7ea7404ca17bc03126c325c6be843cedcc8e28fe4f7d8d5",
+    "src/maintenance.ts": "b074f51ee9dee6415f92080d7dfae0494338e13a66746da1cb15d2afa7afa884",
+    "src/native.ts": "7cf76fadf7d6ee4d6cfa960ddc9fea7690509db5e2df57b7ed8393d811e6259f",
+    "src/store.ts": "cd51e3546f7b7efad46ae122909a66eb8c8031cdd04a18fcae30ef81e204e859",
+    "src/transport.ts": "247c444bdc017ab10db7343889b9f2554412b3c96704b4a1fd62e8fe5f2f1795",
+    "src/vault.ts": "ffe271e29160aebffbb2f41615fb3036df4e363869fbac551c04710109be8514",
+    "src/wire.ts": "ecab6d38bc04e3ec5beaa828d74aad0e55922eb065d7e4bf0e57d6f9211e098a",
+    "test/verified.ts": "edf43a599851ccc7fda22121a437b9969f1db99e09c120d63082a190fae1511f"
+  },
+  "issuerSHA256": "db9eafc565d7181fd3db075b79aab464a34970cb2e607d3202e4f59e5f753424",
+  "scope": "Input file hashes for the five-million verified direct read. Separate source snapshot with the release protocol, Rust engine, CLI verifier and Node dependencies from the same lockfile. No accounts or production services."
+}

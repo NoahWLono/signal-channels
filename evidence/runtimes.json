@@ -1,0 +1,80 @@
+{
+  "archives": [
+    {
+      "name": "electron-v45.8.0-darwin-arm64.zip",
+      "platform": "darwin",
+      "arch": "arm64",
+      "bytes": 121165120
+    },
+    {
+      "name": "electron-v45.8.0-darwin-x64.zip",
+      "platform": "darwin",
+      "arch": "x64",
+      "bytes": 125425763
+    },
+    {
+      "name": "electron-v45.8.0-linux-arm64.zip",
+      "platform": "linux",
+      "arch": "arm64",
+      "bytes": 125186641
+    },
+    {
+      "name": "electron-v45.8.0-linux-x64.zip",
+      "platform": "linux",
+      "arch": "x64",
+      "bytes": 124245609
+    },
+    {
+      "name": "electron-v45.8.0-win32-arm64.zip",
+      "platform": "win32",
+      "arch": "arm64",
+      "bytes": 156264673
+    },
+    {
+      "name": "electron-v45.8.0-win32-x64.zip",
+      "platform": "win32",
+      "arch": "x64",
+      "bytes": 158587363
+    },
+    {
+      "name": "node-v24.22.3-darwin-arm64.tar.gz",
+      "platform": "darwin",
+      "arch": "arm64",
+      "bytes": 53084299
+    },
+    {
+      "name": "node-v24.22.3-darwin-x64.tar.gz",
+      "platform": "darwin",
+      "arch": "x64",
+      "bytes": 54395976
+    },
+    {
+      "name": "node-v24.22.3-linux-arm64.tar.xz",
+      "platform": "linux",
+      "arch": "arm64",
+      "bytes": 30991864
+    },
+    {
+      "name": "node-v24.22.3-linux-x64.tar.xz",
+      "platform": "linux",
+      "arch": "x64",
+      "bytes": 32064292
+    },
+    {
+      "name": "node-v24.22.3-win-arm64.zip",
+      "platform": "win32",
+      "arch": "arm64",
+      "bytes": 33802073
+    },
+    {
+      "name": "node-v24.22.3-win-x64.zip",
+      "platform": "win32",
+      "arch": "x64",
+      "bytes": 37762649
+    }
+  ],
+  "launcherDigestsMatch": true,
+  "architectureHeadersMatch": true,
+  "licenseFilesPresent": true,
+  "scope": "Per-archive SHA-256, launcher digest, executable header and bundled notice checks. Linux x64 runtime execution is tested separately. No execution on the other targets or verification of OS signatures."
+}

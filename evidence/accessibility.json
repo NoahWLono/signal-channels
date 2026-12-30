@@ -1,0 +1,97 @@
+{
+  "chromium": "156.0.8078.79",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "checks": [
+    {
+      "screen": "1120 light setup",
+      "title": "4.14.1",
+      "pass": 19,
+      "review": 1,
+      "issues": []
+    },
+    {
+      "screen": "1120 light empty",
+      "title": "4.14.1",
+      "pass": 15,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "1120 light publisher",
+      "title": "4.14.1",
+      "pass": 21,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "1120 light details",
+      "title": "4.14.1",
+      "pass": 12,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "1120 light timer",
+      "title": "4.14.1",
+      "pass": 16,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "1120 light invite",
+      "title": "4.14.1",
+      "pass": 19,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "320 dark setup",
+      "title": "4.14.1",
+      "pass": 19,
+      "review": 1,
+      "issues": []
+    },
+    {
+      "screen": "320 dark empty",
+      "title": "4.14.1",
+      "pass": 15,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "320 dark publisher",
+      "title": "4.14.1",
+      "pass": 21,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "320 dark details",
+      "title": "4.14.1",
+      "pass": 12,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "320 dark timer",
+      "title": "4.14.1",
+      "pass": 16,
+      "review": 0,
+      "issues": []
+    },
+    {
+      "screen": "320 dark invite",
+      "title": "4.14.1",
+      "pass": 19,
+      "review": 0,
+      "issues": []
+    }
+  ],
+  "scope": "Automated axe-core results and keyboard, layout width and dialog checks on synthetic profiles. Review counts require human assessment. A full accessibility or screen-reader audit is still required."
+}

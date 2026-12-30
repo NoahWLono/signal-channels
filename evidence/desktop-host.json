@@ -1,0 +1,29 @@
+{
+  "platform": "linux",
+  "architecture": "x64",
+  "version": "8.42.0-alpha.1",
+  "electron": "45.8.0",
+  "builder": "26.11.1",
+  "target": "linux-unpacked",
+  "matchingAssets": 7,
+  "matchingMainBundle": true,
+  "matchingPreloadBundle": true,
+  "declaredEntryPointsVerified": 31,
+  "mainBundleSha256": "9da0517bccaf386f0e72230b35db2bd72aebdf84e538cdf387afa028b0c17ee2",
+  "preloadBundleSha256": "5d53dafe18db123a4489b8e2c4474d1ce47f00a5270c291beb6150250abd2aa2",
+  "asarSha256": "9b027426f0481ed4067e79062bde5906c0a5dc0eb14e91c567b495da09581a15",
+  "asarBytes": 40618625,
+  "requiredLinuxAddons": [
+    "libsignal-client",
+    "sqlcipher",
+    "ringrtc"
+  ],
+  "fuses": {
+    "RunAsNode": false,
+    "EnableCookieEncryption": true,
+    "EnableNodeOptionsEnvironmentVariable": false,
+    "EnableNodeCliInspectArguments": false,
+    "OnlyLoadAppFromAsar": true
+  },
+  "scope": "Static checks on the unpacked Linux x64 host. ASAR contents, declared package entry paths, selected integrity hashes, asset comparisons, native file headers and Electron fuse settings. No signing or distribution."
+}

@@ -1,0 +1,67 @@
+{
+  "platform": "Linux",
+  "subscriptions": 3,
+  "postRows": 4,
+  "timerSeconds": [
+    259200,
+    60,
+    259200,
+    259200
+  ],
+  "clientTimes": "milliseconds since the last synthetic Shift keydown",
+  "quietObservationSeconds": 186.11,
+  "readers": {
+    "chromium": {
+      "version": "156.0.8078.79",
+      "timing": {
+        "expired": 58806,
+        "delivered": 144698,
+        "locked": 303790,
+        "activity": 0,
+        "hidden": 0,
+        "errors": 0
+      },
+      "idleRequests": 2,
+      "lockedRequests": 0,
+      "requestsAfterUnlock": 3,
+      "unexpectedRequests": 0
+    },
+    "webkit": {
+      "version": "26.5",
+      "timing": {
+        "expired": 57813,
+        "delivered": 150892,
+        "locked": 301219,
+        "activity": 0,
+        "hidden": 0,
+        "errors": 0
+      },
+      "idleRequests": 2,
+      "lockedRequests": 0,
+      "requestsAfterUnlock": 3,
+      "unexpectedRequests": 0
+    },
+    "electron": {
+      "version": "45.8.0",
+      "timing": {
+        "expired": 58886,
+        "delivered": 144561,
+        "locked": 300410,
+        "activity": 0,
+        "hidden": 0,
+        "errors": 0
+      },
+      "idleRequests": 3,
+      "lockedRequests": 0,
+      "requestsAfterUnlock": 3,
+      "hiddenLockMs": 49829,
+      "unexpectedRequests": 0
+    }
+  },
+  "positionsAfterUnlock": [
+    0,
+    2,
+    3
+  ],
+  "scope": "Three independent readers in local Chromium, Playwright WebKit and the packaged Electron app. Actual foreground activity timers and a real Electron window hide on a private X display. Counts cover channel POST requests, with a full poll interval after lock. No physical suspension, OS lock, secure deletion or memory inspection."
+}

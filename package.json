@@ -1,0 +1,60 @@
+{
+  "name": "private-channels",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "engine": "bash scripts/engine.sh",
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit",
+    "start": "node src/main.ts",
+    "test": "node --test test/*.test.ts",
+    "scale": "node test/scale.ts",
+    "e2e": "python3 test/browser.py",
+    "service": "node scripts/service.mjs",
+    "desktop": "node scripts/desktop.mjs",
+    "test:desktop": "node test/desktop-smoke.ts",
+    "test:startup": "python3 test/desktop_startup.py",
+    "android": "bash scripts/android.sh",
+    "ios": "node scripts/ios.mjs",
+    "fanout": "node test/fanout.ts",
+    "expiry-wave": "node test/expiry-wave.ts",
+    "soak": "node test/soak.ts",
+    "traffic": "node test/traffic.ts",
+    "planning": "node scripts/planning.mjs",
+    "test:planning": "python3 test/planning.py",
+    "verified": "node test/verified.ts",
+    "recovery": "node test/recovery.ts",
+    "test:restore": "node test/restore.ts",
+    "https": "node test/https.ts",
+    "embedded": "python3 test/embedded.py",
+    "bundle": "npm run build && npm run service && npm run desktop && npm run ios && node scripts/notices.mjs",
+    "format": "prettier --write src ops test/*.ts web/*.tsx web/*.css web/index.html scripts/*.mjs platforms/desktop/*.ts package.json tsconfig.json",
+    "verify": "npm run check && npm test && npm run bundle && npm run e2e && npm run embedded",
+    "deps:offline": "node scripts/offline-install.mjs",
+    "engine:offline": "bash scripts/engine-offline.sh",
+    "native": "bash scripts/native.sh",
+    "test:native": "node test/native.ts",
+    "a11y": "python3 test/accessibility.py"
+  },
+  "dependencies": {
+    "@hpke/core": "1.10.1",
+    "@hpke/ohttp": "0.2.0",
+    "lucide-preact": "1.96.0",
+    "preact": "11.3.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "@signalapp/libsignal-client": "0.109.3",
+    "@types/node": "24.19.5",
+    "axe-core": "4.14.1",
+    "electron": "45.8.0",
+    "esbuild": "0.28.2",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2"
+  }
+}

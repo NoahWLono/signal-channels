@@ -1,0 +1,37 @@
+{
+  "chromium": "156.0.8078.79",
+  "webkit": "26.5",
+  "profiles": 2,
+  "lockedSnapshotFields": [
+    "data",
+    "iv",
+    "revision",
+    "salt"
+  ],
+  "cachedFilesMatchingBuild": {
+    "chromium": 7,
+    "webkit": 7
+  },
+  "otherWebStorageEntries": 0,
+  "appCookies": 0,
+  "deviceStringMarkersAbsent": 9,
+  "ledgerStringMarkersAbsent": 8,
+  "publicHandleAndCommitmentObserved": true,
+  "timerSeconds": [
+    259200,
+    60
+  ],
+  "unchangedWhileLocked": true,
+  "changedOnOfflineUnlock": true,
+  "visibleAfterUnlock": 1,
+  "liveAttachmentRows": [
+    2,
+    1
+  ],
+  "backupAttachmentRows": [
+    2,
+    2
+  ],
+  "signedHeaders": 2,
+  "scope": "Two disposable browser contexts and one local service. Checks DOM, Web Storage, Cache API, IndexedDB shape, selected literal strings in SQLite files, and an unmodified admin snapshot. No inspection of unrelated browser storage, memory, external backups, disk remnants or physical devices."
+}

@@ -1,0 +1,95 @@
+{
+  "node": "v24.22.3",
+  "caddy": "2.6.2",
+  "serviceProcesses": 3,
+  "proxyProcesses": 2,
+  "edgeTls": "1.3",
+  "gatewayTls": "1.3",
+  "ledger": "mutual TLS 1.3",
+  "preprovisionedLedger": true,
+  "privatePathsHidden": true,
+  "accessControlPreflight": true,
+  "timedTextBytes": 4096,
+  "verifiedDecryption": true,
+  "invitationResetAndLeave": true,
+  "upstreamOutageStatus": 502,
+  "selectedLogMarkersAbsent": true,
+  "pinnedBrowser": {
+    "browser": "156.0.8078.79",
+    "tlsCertificateValidation": true,
+    "freshContexts": 2,
+    "pinnedRelayOnly": true,
+    "tunnelRequests": 6,
+    "cookiePresentAtStaticOrigin": true,
+    "tunnelWithoutCookieOrReferrer": true,
+    "syntheticTextNotInOuterRequests": true,
+    "timedTextVerifiedReadOnly": true
+  },
+  "linked": {
+    "chromium": "156.0.8078.79",
+    "webkit": "26.5",
+    "androidAssetsFromApk": 7,
+    "directChromiumTls": true,
+    "encryptedPostsToRelay": {
+      "android": 10,
+      "ios": 6
+    },
+    "http200Replies": {
+      "android": 10,
+      "ios": 6
+    },
+    "publisherTransport": {
+      "http200WithFullBody": 10,
+      "bytesPerBody": 1110,
+      "finishedEvents": 7,
+      "canceledAfterFullBody": 3,
+      "missingOrShortBodies": 0,
+      "scope": "Every publisher POST must return HTTP 200 and all 1,110 expected bytes. The UI separately checks each acknowledgement, membership count and the posts on independent readers. The browser's terminal event is reported even when it follows a complete encrypted response."
+    },
+    "desktop": [
+      {
+        "stage": "link",
+        "electron": "45.8.0",
+        "encryptedRequests": 4,
+        "readOnly": true,
+        "matchingOrderedPosts": 2,
+        "lockedBeforeExit": true
+      },
+      {
+        "stage": "reopen",
+        "electron": "45.8.0",
+        "encryptedRequests": 2,
+        "readOnly": true,
+        "matchingOrderedPosts": 2,
+        "lockedAtStart": true,
+        "expiredTextObserved": false
+      }
+    ],
+    "channels": 1,
+    "readerDevices": 2,
+    "activeSubscriptions": 1,
+    "afterLeave": 0,
+    "timerSeconds": [
+      259200,
+      60,
+      259200
+    ],
+    "offlineWebKitExpiry": true,
+    "elapsedClock": "wall clock",
+    "laterPostReadOnBoth": true,
+    "pageOrUnexpectedRequestErrors": 0,
+    "scope": "Android assets served over loopback HTTPS to Linux Chromium on a separate port from the relay. The iOS document ran in Linux WebKit. A linked Electron reader used two real standalone processes on a private display. One disposable Caddy service with distinct local relay, gateway and ledger. Chromium and Electron trust the test CA via temporary NSS. The Playwright driver validates TLS on behalf of the WebKit route. No mobile hardware, Java or Swift runtime, Apple build or production service.",
+    "streamCheck": {
+      "http200WithFullBody": 26,
+      "bytesPerBody": 1110,
+      "finishedEvents": 22,
+      "canceledAfterFullBody": 4,
+      "missingOrShortBodies": 0,
+      "scope": "Separate temporary Chromium context. Test-only browser observers count each received byte, end of stream, HTTP status and fetch abort signal. The UI checks creation, 12 acknowledged posts and 13 subscription counts. Browser terminal events are counted independently. No mobile app process or field network.",
+      "completeReads": 26,
+      "abortedFetchSignals": 0,
+      "acknowledgedPosts": 12
+    }
+  },
+  "scope": "Loopback only. Caddy site templates with ephemeral certificates, private binds and random ports. OHTTP, independent relay, gateway and private ledger processes. Test CA trusted only for this run. No public DNS, production certificates, remote networks or operator isolation."
+}

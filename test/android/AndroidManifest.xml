@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.privatechannels.devicechecks">
+  <application android:label="Channels device checks" android:allowBackup="false"
+      android:testOnly="true" android:usesCleartextTraffic="false"/>
+  <instrumentation android:name=".DeviceCheck"
+      android:targetPackage="org.privatechannels.checkhost"
+      android:label="Channels WebView integration"/>
+</manifest>
