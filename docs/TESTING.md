@@ -71,6 +71,31 @@ CHANNEL_VERIFIED_READERS=5000000 CHANNEL_VERIFIED_WORKERS=4 CHANNEL_VERIFIED_WID
 
 The maximum outstanding reads in this example is 16. The enrollment stage loads synthetic commitments in batches of 5,000 and checks the indexed count. Only after the roster is complete does it publish one three-day post. A per-worker checkpoint records the next ticket in its own range. A stopped test can resume by setting `CHANNEL_VERIFIED_RESUME` to its own named `build/verified-XXXXXX` directory and supplying the same verifier configuration. Use only your own unchanged fixture, sources and binaries. Resume before the test post expires. Completed range counts omit discarded partial attempts. An uninterrupted successful run removes its fixture. Keep interrupted and resumed fixtures private and out of archives.
 
+### Per-reader results
+
+These three completed tests used the same test program with different fixtures. Every completed read checked authorization, the signed sequence, the publisher’s tip and the decrypted timed post. In each case the database held one signed record and one removable encrypted body. The ceiling on parallel reads is the number of workers times the batch width.
+
+| Path | Subscriptions checked | At most in flight | Successful issuance checks | Encrypted HTTP calls | Read time | Restarts |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Encrypted HTTP, two gateways](../evidence/verified-http.json) | 1,024 | 8 | 1,024 | 2,048 | 0h 00m 41s | 0 |
+| [In process](../evidence/verified.json) | 5,000,000 | 16 | 5,000,872 | 0 | 16h 34m 47s | 0 |
+| [Encrypted HTTP, eight gateways](../evidence/verified-ohttp.json) | 1,000,000 | 128 | 1,003,045 | 2,006,090 | 8h 13m 12s | 3 |
+
+Read time starts after local enrollment and includes interruptions and competing work. The small run used two workers. The million-ticket test used eight loopback gateways. The direct test used four workers and no HTTP. Crossing a 15-minute interval can require another issuance and page request. A successful range counts each reader once. Attempts that never reached a checkpoint are excluded from the request totals. These figures do not estimate a failure rate, a maximum delivery rate or a production service level.
+
+A fourth test targeting five million subscriptions over eight local OHTTP gateways was still in progress at export. Its snapshot contains 2,308,096 completed reads across eight disjoint ranges. It has no final result in this package. To run it, build the native helper and run the following command in an isolated tree. Change the count to 1000000 to repeat the completed million-ticket test. The heap setting was used after the first interruption in each test. The [input hashes](../evidence/verified-inputs.json) cover the three large runs. The [attempt history](../evidence/verification-attempts.json) records when the optional diagnostics observer was present.
+
+```sh
+CHANNEL_TEST_NATIVE="$PWD/native/target/release/channels-issuer" \
+CHANNEL_VERIFIED_READERS=5000000 CHANNEL_VERIFIED_WORKERS=8 \
+CHANNEL_VERIFIED_WIDTH=16 CHANNEL_VERIFIED_DIRECT=0 \
+node --max-old-space-size=384 test/verified.ts
+```
+
+**Interruptions.** For 1,000,000 subscriptions, the interrupted attempts had saved 163,840 (Node assertion), 516,096 (network error), 778,240 (Node assertion) completed reads respectively. For 5,000,000 subscriptions, the interrupted attempts had saved 0 (network error), 573,440 (network error) completed reads respectively. The numbers are cumulative within each fixture. A resume continues from saved ranges after checking the input files, local verifier and each range boundary.
+
+During one interrupted attempt, only one worker reported its totals. It recorded 16 HTTP errors. Its three sampled errors were connection resets after 6,156–6,195 ms. Its largest observed event-loop delay was 6,090 ms. Node 24.22.3 then reported an assertion in an elliptic-curve key generation callback. The [timing control](#http-timing-control) and [service pause](#a-queued-post-during-a-service-pause) give one reproducible way to lose a connection. They do not establish the cause of these failures. The verification tool runs clients and local gateways in worker threads. Repeat with separate hosts and investigate the runtime exits before any production pilot.
+
 ### Inspect a local verification run
 
 For troubleshooting the synthetic HTTP test, Node can report counts and timing from its HTTP diagnostics channel. Use the optional observer with the same reader, worker, width and verifier environment variables. A quick local check is shown below.

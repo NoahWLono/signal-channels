@@ -47,6 +47,10 @@ Use the calculator's **Ongoing refreshes** view to adjust the interval. Each bar
 
 Include the minutes after each boundary when testing gateway and ledger saturation. Every credential issuance requires a subscription check. A cached page can reduce repeated ledger reads, but a gateway must still verify each presentation and return a separate encrypted response.
 
+## Delivery to every subscription
+
+The [direct test](../evidence/verified.json) verified and decrypted the same signed post for five million independent subscriptions. It used no HTTP. The [completed encrypted HTTP test](../evidence/verified-ohttp.json) checked one million subscriptions through 2,006,090 requests counted in the saved ranges. The gateways ran on loopback, with no separate relay or TLS. The test used at most 128 concurrent reads and needed three restarts. A larger OHTTP run was unfinished at export. The [comparison and interruption record](TESTING.md#per-reader-results) includes the elapsed time and partial count. The demand estimates above still need validation under live traffic.
+
 ## Four hours at the storage limit
 
 The [full-channel run](../evidence/occupied.json) started with 4,999,952 preloaded tickets and 48 readers joining through a TLS relay. During the four hours, those 48 readers made 4,656 refreshes and checked 1,056 deliveries. A wave of 48 concurrent refreshes took 2.79 seconds at the median and 4.47 seconds at the 95th percentile. Two excess joins were rejected, including after a gateway restart and 48 departures and replacements. The backup passed its checks while the service stayed online.

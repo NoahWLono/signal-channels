@@ -63,19 +63,20 @@ assert len(evidence("host-apk")["packages"]) == 5 and evidence("host-apk")["same
 assert evidence("desktop-profile")["asarSha256"] == evidence("desktop-host")["asarSha256"]
 assert evidence("desktop-profile")["profiles"] == ["fresh", "reopened"]
 assert evidence("expiry-wave")["cleanupBatches"] == [500, 500, 1]
-delivery = "Five million local reads returned the same signed three-day post. One client decrypted it. Advancing the test clock removed the only encrypted body."
-delivery_file = "timed-fanout.json"
-if Path("evidence/verified.json").is_file():
-    checked = evidence("verified")
+for dataset, size, parallel in [("verified", 5000000, 16), ("verified-ohttp", 1000000, 128)]:
+    checked = evidence(dataset)
     assert (
         checked["distinctSubscriptions"]
         == checked["acceptedPresentations"]
         == checked["verifiedAndDecryptedTimedPosts"]
-        == 5000000
+        == size
     )
-    assert checked["transport"] == "in-process" and checked["maximumReadsInFlight"] == 16
-    delivery = "Five million distinct test subscriptions each used a fresh proof and verified and decrypted one timed post. This in-process run used up to 16 reads at once."
-    delivery_file = "verified.json"
+    assert checked["maximumReadsInFlight"] == parallel
+runs = evidence("verification-attempts")["attempts"]
+assert len(runs["verified-ohttp"]) == 4 and runs["verified-ohttp"][-1]["exit"] == 0
+assert runs["verified-ohttp-full"][-1]["completedDistinct"] == 2308096
+assert runs["verified-ohttp-full"][-1]["exit"] is None
+delivery = "Five million subscriptions verified and decrypted one timed post in process. Over local OHTTP, one million did so with up to 128 reads at once and three restarts. A larger OHTTP test was still running at export."
 assert cap["slots"] == walk["authenticatedLocalReads"] == 5000000
 assert cap["overflow"] == "FULL" and walk["allEnvelopesMatch"]
 assert net["signedPostDeliveries"] == 128 and net["remainingAfterLeave"] == 0
@@ -518,9 +519,7 @@ for j, (head, copy) in enumerate(tests):
         rule(42, y + 58, 570)
 label("Evidence files", 42, 624, 10.5, "b")
 label("Source/evidence/", 214, 624, 9.6, "m", blue)
-label(
-    "capacity.json   " + delivery_file + "   soak.json   recovery.json", 214, 641, 8.6, "m", muted
-)
+label("verified.json   verified-ohttp.json   verification-attempts.json", 214, 641, 8.6, "m", muted)
 note(
     660,
     "What is still unknown",
@@ -651,8 +650,8 @@ rows = [
     ),
     (
         "Service",
-        "Checked TLS delivery, the active ticket cap and recovery from a verified backup on local services.",
-        "Run a staged load and recovery drill. Validate quotas, expiry, backups and independent operations.",
+        "Checked TLS delivery, the active ticket cap, lost replies and recovery from a verified backup.",
+        "Investigate HTTP resets and Node.js aborts. Repeat load and recovery tests on separate hosts.",
     ),
 ]
 for j, (name, done, todo) in enumerate(rows):

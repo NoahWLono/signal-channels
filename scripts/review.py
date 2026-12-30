@@ -210,6 +210,111 @@ def check_desktop_accounts(archive, files):
     assert app["requests"]["publisher"] > 0 and app["requests"]["reader"] > 0
 
 
+def check_verified(capacity):
+    # The issuer and sources cover the three large independent fixtures.
+    inputs = evidence("verified-inputs")
+    assert inputs["issuerSHA256"] == evidence("reproduction")["sha256"]["channels-issuer"]
+    check = {
+        "test/verified.ts",
+        "package-lock.json",
+        "engine/Cargo.lock",
+        "native/Cargo.lock",
+    }
+    for pattern in ["src/*.ts", "engine/pkg/*", "engine/src/*.rs", "native/src/*.rs"]:
+        check.update(p.relative_to(root).as_posix() for p in root.glob(pattern) if p.is_file())
+    assert len(check) == 25
+    assert inputs["sourceSHA256"] == {name: digest(root / name) for name in check}
+    profiles = {
+        "verified": (capacity, 4, 16, "in-process"),
+        "verified-http": (1024, 2, 8, "OHTTP loopback"),
+        "verified-ohttp": (1_000_000, 8, 128, "OHTTP loopback"),
+    }
+    for name, (total, workers, maximum, transport) in profiles.items():
+        measured = evidence(name)
+        assert measured["transport"] == transport and measured["verifier"] == "native"
+        assert measured["node"] == "v24.22.3" and measured["platform"] == "linux"
+        assert measured["gatewayWorkers"] == workers and measured["maximumReadsInFlight"] == maximum
+        assert (
+            measured["distinctSubscriptions"]
+            == measured["acceptedPresentations"]
+            == measured["verifiedAndDecryptedTimedPosts"]
+            == total
+        )
+        issued = measured["successfulIssuanceChecks"]
+        assert issued >= total
+        assert measured["postRows"] == measured["attachmentRows"] == 1
+        calls = measured["encryptedHttpRequests"]
+        if transport == "in-process":
+            assert calls == 0
+        else:
+            assert calls >= total + issued
+        seconds = measured["readElapsedSeconds"]
+        assert 0 < seconds < 3 * 86400 and measured["setupSeconds"] > 0
+        assert abs(measured["readsPerSecond"] - total / seconds) <= 0.00501
+
+    log = evidence("verification-attempts")
+    assert log["observerSHA256"] == digest(root / "test/verified-diagnostics.mjs")
+    assert log["node"] == "v24.22.3" and log["platform"] == "linux"
+    attempts = log["attempts"]
+    assert set(attempts) == {"verified-ohttp", "verified-ohttp-full"}
+    assert [x["completedDistinct"] for x in attempts["verified-ohttp"][:3]] == [
+        163_840,
+        516_096,
+        778_240,
+    ]
+    assert [x["completedDistinct"] for x in attempts["verified-ohttp-full"][:2]] == [0, 573_440]
+    assert [x["exit"] for x in attempts["verified-ohttp"][:3]] == [134, 1, 134]
+    assert [x["exit"] for x in attempts["verified-ohttp-full"][:2]] == [1, 1]
+    for name, records in attempts.items():
+        partial = name == "verified-ohttp-full"
+        total = capacity if partial else profiles[name][0]
+        workers = 8
+        previous = [0] * workers
+        for i, record in enumerate(records):
+            through = record["throughByRange"]
+            assert len(through) == workers
+            assert all(a <= b <= total // workers for a, b in zip(previous, through, strict=True))
+            assert sum(through) == record["completedDistinct"]
+            if partial and i == len(records) - 1:
+                assert record["exit"] is None and record["outcome"] == "in progress at export"
+                assert record["target"] == total and sum(through) == 2_308_096 < total
+                assert record["observer"] and record["maxOldSpaceSizeMiB"] == 384
+                break
+            assert record["lastPrintedCount"] <= sum(through)
+            previous = through
+            status = record["exit"]
+            assert (status == 0) == (i == len(records) - 1)
+            assert (
+                record["outcome"]
+                == {
+                    0: "completed",
+                    1: "NETWORK",
+                    134: "Node assertion in EC key generation callback",
+                }[status]
+            )
+            assert record["maxOldSpaceSizeMiB"] == (384 if i else None)
+            assert record["observer"] == (i >= 2)
+            if record["observer"]:
+                stats = record["diagnostics"]
+                assert 0 <= stats["workersReporting"] <= workers
+                if stats["workersReporting"]:
+                    assert stats["created"] >= stats["completed"] + stats["errors"]
+                    assert stats["maxLoopDelayMs"] >= 0 and stats["maxCompletedMs"] >= 0
+        if not partial:
+            assert sum(previous) == total
+            final = records[-1]["diagnostics"]
+            assert final["workersReporting"] == 8 and final["errors"] == 0
+            assert final["created"] == final["completed"] == 444936
+    sample = attempts["verified-ohttp"][2]["diagnostics"]
+    assert (
+        sample["workersReporting"] == 1
+        and sample["errors"] == 16
+        and sample["maxLoopDelayMs"] == 6090
+    )
+    assert [s["category"] for s in sample["sampledErrors"]] == ["ECONNRESET"] * 3
+    assert [s["durationMs"] for s in sample["sampledErrors"]] == [6156, 6194, 6195]
+
+
 def check_metrics():
     files = evidence("delivery-files")
     assert len(files["core"]) == 47 and len(files["extras"]) == 72
@@ -239,40 +344,7 @@ def check_metrics():
         assert walk["postRows"] == 1 and walk["allEnvelopesMatch"]
     timed = evidence("timed-fanout")
     assert timed["timerDays"] == 3 and timed["expiredAttachmentRows"] == 0
-    for proof in ["verified", "verified-http"]:
-        if (root / "evidence" / (proof + ".json")).is_file():
-            measured = evidence(proof)
-            total = measured["distinctSubscriptions"]
-            assert (
-                measured["acceptedPresentations"]
-                == measured["verifiedAndDecryptedTimedPosts"]
-                == total
-            )
-            assert measured["successfulIssuanceChecks"] >= total
-            assert measured["postRows"] == measured["attachmentRows"] == 1
-            if proof == "verified":
-                assert total == capacity["slots"] and measured["transport"] == "in-process"
-                assert measured["maximumReadsInFlight"] == 16
-                assert measured["encryptedHttpRequests"] == 0 and measured["verifier"] == "native"
-                inputs = evidence("verified-inputs")
-                assert (
-                    inputs["issuerSHA256"] == evidence("reproduction")["sha256"]["channels-issuer"]
-                )
-                check = {
-                    "test/verified.ts",
-                    "package-lock.json",
-                    "engine/Cargo.lock",
-                    "native/Cargo.lock",
-                }
-                for pattern in ["src/*.ts", "engine/pkg/*", "engine/src/*.rs", "native/src/*.rs"]:
-                    check.update(
-                        p.relative_to(root).as_posix() for p in root.glob(pattern) if p.is_file()
-                    )
-                assert inputs["sourceSHA256"] == {name: digest(root / name) for name in check}
-            else:
-                assert total == 1024 and measured["transport"] == "OHTTP loopback"
-                assert measured["encryptedHttpRequests"] >= total * 2
-    assert (root / "evidence/verified-http.json").is_file()
+    check_verified(capacity["slots"])
     bench = evidence("credentials")
     assert (
         bench["sample"] == 512 and bench["interoperation"] == bench["overlapAndShutdown"] == "PASS"

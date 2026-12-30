@@ -1,0 +1,172 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "observerSHA256": "ee44d527b49d54e9cce2588919f0934b0335503f90b6db05a59216544b1f896a",
+  "scope": "Synthetic loopback tests using Node worker threads. Each attempt continues the same eight disjoint ranges in its own fixture. throughByRange counts completed subscriptions from each range start, including earlier attempts. The main progress log updates less often than checkpoints. Totals from HTTP diagnostics include only reporting workers for a single attempt. Partial attempts can repeat requests. The final entry for verified-ohttp-full is a checkpoint snapshot of a test still in progress at export. It is not a completed result. No error rate or root cause is inferred.",
+  "attempts": {
+    "verified-ohttp": [
+      {
+        "exit": 134,
+        "outcome": "Node assertion in EC key generation callback",
+        "maxOldSpaceSizeMiB": null,
+        "observer": false,
+        "lastPrintedCount": 163840,
+        "throughByRange": [
+          20480,
+          20480,
+          20480,
+          20480,
+          20480,
+          20480,
+          20480,
+          20480
+        ],
+        "completedDistinct": 163840
+      },
+      {
+        "exit": 1,
+        "outcome": "NETWORK",
+        "maxOldSpaceSizeMiB": 384,
+        "observer": false,
+        "lastPrintedCount": 514048,
+        "throughByRange": [
+          63488,
+          65536,
+          63488,
+          63488,
+          65536,
+          65536,
+          63488,
+          65536
+        ],
+        "completedDistinct": 516096
+      },
+      {
+        "exit": 134,
+        "outcome": "Node assertion in EC key generation callback",
+        "maxOldSpaceSizeMiB": 384,
+        "observer": true,
+        "lastPrintedCount": 778240,
+        "throughByRange": [
+          96256,
+          98304,
+          96256,
+          96256,
+          98304,
+          98304,
+          96256,
+          98304
+        ],
+        "completedDistinct": 778240,
+        "diagnostics": {
+          "workersReporting": 1,
+          "sampledErrors": [
+            {
+              "category": "ECONNRESET",
+              "durationMs": 6156,
+              "maxLoopDelayMs": 6090
+            },
+            {
+              "category": "ECONNRESET",
+              "durationMs": 6194,
+              "maxLoopDelayMs": 6090
+            },
+            {
+              "category": "ECONNRESET",
+              "durationMs": 6195,
+              "maxLoopDelayMs": 6090
+            }
+          ],
+          "created": 69364,
+          "completed": 69348,
+          "errors": 16,
+          "maxCompletedMs": 5288,
+          "maxLoopDelayMs": 6090
+        }
+      },
+      {
+        "exit": 0,
+        "outcome": "completed",
+        "maxOldSpaceSizeMiB": 384,
+        "observer": true,
+        "lastPrintedCount": 1000000,
+        "throughByRange": [
+          125000,
+          125000,
+          125000,
+          125000,
+          125000,
+          125000,
+          125000,
+          125000
+        ],
+        "completedDistinct": 1000000,
+        "diagnostics": {
+          "workersReporting": 8,
+          "sampledErrors": [],
+          "created": 444936,
+          "completed": 444936,
+          "errors": 0,
+          "maxCompletedMs": 5499,
+          "maxLoopDelayMs": 4589
+        }
+      }
+    ],
+    "verified-ohttp-full": [
+      {
+        "exit": 1,
+        "outcome": "NETWORK",
+        "maxOldSpaceSizeMiB": null,
+        "observer": false,
+        "lastPrintedCount": 0,
+        "throughByRange": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "completedDistinct": 0
+      },
+      {
+        "exit": 1,
+        "outcome": "NETWORK",
+        "maxOldSpaceSizeMiB": 384,
+        "observer": false,
+        "lastPrintedCount": 569344,
+        "throughByRange": [
+          71680,
+          71680,
+          71680,
+          71680,
+          71680,
+          71680,
+          71680,
+          71680
+        ],
+        "completedDistinct": 573440
+      },
+      {
+        "outcome": "in progress at export",
+        "exit": null,
+        "maxOldSpaceSizeMiB": 384,
+        "observer": true,
+        "throughByRange": [
+          288768,
+          288768,
+          286720,
+          286720,
+          288768,
+          288768,
+          290816,
+          288768
+        ],
+        "completedDistinct": 2308096,
+        "target": 5000000
+      }
+    ]
+  }
+}

@@ -27,5 +27,5 @@
     "test/verified.ts": "edf43a599851ccc7fda22121a437b9969f1db99e09c120d63082a190fae1511f"
   },
   "issuerSHA256": "db9eafc565d7181fd3db075b79aab464a34970cb2e607d3202e4f59e5f753424",
-  "scope": "Input file hashes for the five-million verified direct read. Separate source snapshot with the release protocol, Rust engine, CLI verifier and Node dependencies from the same lockfile. No accounts or production services."
+  "scope": "Matching inputs for verified.json, verified-ohttp.json and the unfinished full HTTP run in verification-attempts.json. All three synthetic fixtures used the same release protocol, engine, CLI verifier, test source and dependency lock. The HTTP diagnostics observer is tracked separately."
 }
